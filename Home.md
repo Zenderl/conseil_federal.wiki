@@ -18,5 +18,5 @@ afin de determiner les simimlitudes que l'on peut voir avec les membres du Conse
 ## phase exploratoire
 
 * [liste des Conseillers federaux](https://github.com/Zenderl/conseil_federal/wiki/liste_Conseil_federal)
-* catalogue d'informations
+* [catalogue d'informations](https://github.com/Zenderl/conseil_federal/wiki/catalogue-d'information)
 
