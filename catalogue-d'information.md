@@ -22,8 +22,9 @@
 
 ### relations entre objets
 * personne est originaire de tel lieu
-* personne était au Conseil federal avec telle(s) personnes
-* personne a telle degré de formation et telle occupation
+* personne est au Conseil federal avec telle(s) personnes
+* personne a tel degré de formation et telle occupation
 * personne a membre de telle organisation parlement et executif
-* personne parle telle langue 
+* personne est en charge de tel dicastère
+* personne est originaire de telle région linguistique 
 * personne est membre de tel parti politique
