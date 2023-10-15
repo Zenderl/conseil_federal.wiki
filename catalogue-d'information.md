@@ -20,6 +20,30 @@
 * type
 * langue
 
+### organisation parlement
+* nom
+* type
+* mandat
+* siege
+* fonction particuliere
+* niveau politique
+* autres mandats
+* duree
+
+### organisation executif
+* nom
+* niveau politique
+* mandat
+* siege
+* dicastere
+* fonction
+* duree
+
+### organisation professionelle
+* formation
+* occupation
+* diplome
+
 ### relations entre objets
 * personne est originaire de tel lieu
 * personne est au Conseil federal avec telle(s) personnes
