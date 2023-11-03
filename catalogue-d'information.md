@@ -5,18 +5,26 @@
 ### personne
 * nom
 * prenom
-* date de naissance
 * date de mort
 * canton d'origine
-* parti politique
 * mandat au Conseil federal
 * dicastères 
+
+### organisation politique
+* nom du parti politique
 * poste politique
-* durée
+* duree
+
+### naissance
+* date de naissance
 
 ### lieu
 * nom
 * canton
+* longitude
+* latitude
+
+### geographic place type
 * type
 * langue
 
@@ -24,7 +32,6 @@
 * nom
 * type
 * mandat
-* siege
 * fonction particuliere
 * niveau politique
 * autres mandats
@@ -34,7 +41,6 @@
 * nom
 * niveau politique
 * mandat
-* siege
 * dicastere
 * fonction
 * duree
@@ -52,3 +58,6 @@
 * personne est en charge de tel dicastère
 * personne est originaire de telle région linguistique 
 * personne est membre de tel parti politique
+* occupation parlementaire prend place dans tel lieu
+* naissance prend place dans tel lieu
+* organisation executif prend place dans tel lieu
