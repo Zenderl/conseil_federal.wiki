@@ -1,6 +1,6 @@
 # modele rationnel
 
-Le modèle rationnel développer sur SQLite Studio a été fait depuis [cette page](https://phn-wiki.ish-lyon.cnrs.fr/doku.php?id=intro_histoire_numerique:modele_logique)
+Le modèle rationnel développé sur SQLite Studio a été fait depuis [cette page](https://phn-wiki.ish-lyon.cnrs.fr/doku.php?id=intro_histoire_numerique:modele_logique)
 
 * Personne (_pk_personne_, Pnom, Pprenom, Pcanton_d'origine, Psexe, Pdate_de_mort, _fk_naissance, fk_occupation_)
 * Dicastere (_pk_dicastere_, Dnom)
