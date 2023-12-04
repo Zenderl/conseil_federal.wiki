@@ -7,13 +7,6 @@
 * prenom
 * date de mort
 * canton d'origine
-* mandat au Conseil federal
-* dicastères 
-
-### organisation politique
-* nom du parti politique
-* poste politique
-* duree
 
 ### naissance
 * date de naissance
@@ -21,43 +14,58 @@
 ### lieu
 * nom
 * canton
-* longitude
-* latitude
-
-### geographic place type
-* type
 * langue
 
-### organisation parlement
+### organisation 
 * nom
-* type
-* mandat
-* fonction particuliere
+* definition
 * niveau politique
-* autres mandats
-* duree
 
-### organisation executif
+### membre
+* date debut
+* date fin
+
+### dicastere
 * nom
-* niveau politique
-* mandat
-* dicastere
-* fonction
-* duree
 
-### organisation professionelle
-* formation
-* occupation
-* diplome
+### exercice
+* date de but
+* date fin
+
+### fonction
+* nom
+* niveau
+
+### occupation
+* date debut
+* date fin
+
+### metier
+* nom
+* definition
+
+### groupe
+* definition
+
+### formation
+* date debut
+* date fin 
+
+### domaine
+* nom
+* definition
 
 ### relations entre objets
 * personne est originaire de tel lieu
 * personne est au Conseil federal avec telle(s) personnes
-* personne a tel degré de formation et telle occupation
+* personne a telle formation et telle occupation
 * personne a membre de telle organisation parlement et executif
+* personne est membre de telle organisation a tel(s) niveau(x)
 * personne est en charge de tel dicastère
 * personne est originaire de telle région linguistique 
 * personne est membre de tel parti politique
-* occupation parlementaire prend place dans tel lieu
+* personne a exerce telle fonction
+* organisation prend place dans tel lieu
 * naissance prend place dans tel lieu
-* organisation executif prend place dans tel lieu
+* personne a une occupation dans tel groupe
+* personne a tel niveau de formation
