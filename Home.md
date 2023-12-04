@@ -20,4 +20,4 @@ afin de determiner les simimlitudes que l'on peut voir avec les membres du Conse
 * [liste des Conseillers federaux](https://github.com/Zenderl/conseil_federal/wiki/liste_Conseil_federal)
 * [catalogue d'informations](https://github.com/Zenderl/conseil_federal/wiki/catalogue-d'information)
 * [modele rationnel](https://github.com/Zenderl/conseil_federal/wiki/modele_rationnel)
-
+* [commentaire modele conceptuel](https://github.com/Zenderl/conseil_federal/wiki/commentaire-sur-le-modele-conceptuel)
