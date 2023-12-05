@@ -8,6 +8,18 @@ Dans le cadre de ce projet, nous allons nous pencher sur les membres du Conseil 
 
 afin de determiner les simimlitudes que l'on peut voir avec les membres du Conseil federal, nous avons decide d'un certains nombres de classes, et leurs proprietes. ces differentes classes vont permettre de comparer de maniere structures les Conseillers federaux. 
 
+## informations sur les partis
+au fil de l'histoire de la Confederation suisse les partis représentés dans l'echiquier politique ont pu évoluer, que ce soit en fusionnant, en changeant de nom ou alors en disparaissant petit à petit. Afin de faciliter l'anayse de la base de donnees, j'ai du faire quelques choix que je souhaite expliciter ici. ci-dessous je propose également une définition du positionnement politique de chaque parti represente au Conseil federal, cela en se basant sur les fiches wikipedia.
+* PS, Parti socialiste fonde en 1888, se positionne comme centre-gauche a gauche
+* LC, Le Centre fonde en 2021 de la fusion entre le Parti bourgeois democrate et le Parti democrate chretien, se positionne comme centre a centre-droite 
+* PRD, Parti radical democratique, fonde en 1894 disparait en 2008, se positionne comme centre-droite a droite
+* PDC, Parti democrate-chretien, fonde en 1848 disparait en 2021, porte differents noms selon les epoques parti catholique conservateur (1848-1874), association conservatrice suisse (1874-1881), union conservatrice (1881-1894), union populaire catholique (1894-1912), parti conservateur populaire (1912-1957), parti conservateur chretien-social (1957-1970), parti democrate-chretien (1970-2020), pour des questions de cohérence seul le nom de PDC a ete retenu pour la base de donnees, se positionne comme centre-droite
+* PLS, Parti liberal suisse, fonde en 1913 disparait en 2009, se positionne comme centre-droite a droite
+* PAI, Parti des paysans artisans et independants, fonde en 1911 (1936 comme parti national) disparait en 1971, se positionne comme droite a extreme-droite
+* UDC, Union democratique du centre, fonde en 1971 de la fusion entre Parti des paysans artisans et independants et Parti democratique suisse, se positionne comme droite a extreme-droite
+* PBD, Parti bourgeois democrate, fonde en 2008 disparait en 2021, se positionne comme centre a centre-droite
+* PLR, Parti liberal-radical, fonde en 2009 de la fusion entre Parti radical democratique et le Parti liberal suisse, se positionne comme centre a centre-droit
+
 ### questions de recherches
 * est-ce qu'il existe des similitudes entre les partis politiques et les régions linguistiques des elus ?
 * est-ce que les elus sont necessairement passes par des executifs ou est-ce qu'une experience dans un parlement suffit?
