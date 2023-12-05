@@ -1,0 +1,2 @@
+# modele conceptuel MCD, commentaire
+ce document regroupe le commentaire de mon modele conceptuel en se basant sur le modele MCD importer sur github ainsi que mon [catalogue d'information](https://github.com/Zenderl/conseil_federal/wiki/catalogue-d'information)
