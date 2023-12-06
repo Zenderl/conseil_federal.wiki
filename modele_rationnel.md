@@ -2,9 +2,9 @@
 
 Le modele rationnel developpe sur SQLite Studio a ete fait en se basant sur les informations de [cette page](https://phn-wiki.ish-lyon.cnrs.fr/doku.php?id=intro_histoire_numerique:modele_logique)
 
-* Personne (_pk_personne_, nom, prenom, canton_d'origine, sexe, date_de_mort)
+* Personne (_pk_personne_, nom, prenom, canton_d'origine, sexe, date_de_mort [TEXT, format ISO])
 * Dicastere (_pk_dicastere_, nom)
-* Exercice (_pk_exercice_, date_debut, date_fin, _fk_fonction_)
+* Exercice (_pk_exercice_, annee_debut [INTEGER], annee_fin [INTEGER], _fk_fonction_)
 * Fonction (_pk_fonction_, nom, niveau)
 * Lieu (_pk_lieu_, nom, canton, langue)
 * Membre (_pk_membre_, date_debut, date_fin, fk_organisation, _fk_dicastere_, _fk_personne_, _fk_lieu_, _fk_exercice_)
