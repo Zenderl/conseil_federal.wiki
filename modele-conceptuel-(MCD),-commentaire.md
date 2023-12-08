@@ -26,3 +26,21 @@ il s'agit de la durée durant laquelle une des personne aura suivie une formatio
 
 ### proprietes
 date de debut, de fin et le degre du dipolme de cette formation, il sagit d'une classe temporelle (temporal entity). Par exemple: "Henry Druey a fait entre 1818 et 1820 une formation en droit et a obtenu un master."
+
+## domaine
+il s'agit des domaines de formation, cela permet de noter le nom et d'ajouter des informations sur la formation
+
+### proprietes
+nom, definition, il s'agit d'une classe objet (persistent item). Exemple "Numa Droz s'est forme comme graveur dans l'horlogerie."
+
+## membre
+il s'agit d'une des deux classes les plus centrales dans le MCD, elle permet de renseigner sur les différents mandats et les fonctions propres à ces mandats. 
+
+### proprietes
+annee debut, annee fin, il s'agit d'une classe temporelle (temporal entity). par exemple "Elisabeth Kopp a ete conseillere communale entre 1871 et 1876"
+
+## dicastere
+il s'agit d'une classe permettant de renseigner sur les dicasteres et leur membres au Conseil federal.
+
+### proprietes
+nom, 
