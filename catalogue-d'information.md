@@ -64,6 +64,7 @@
 * personne est originaire de tel lieu
 * personne est au Conseil federal avec telle(s) personnes
 * personne a telle formation et telle occupation
+* personne est membre de tel parti politique
 * personne a membre de telle organisation parlement et executif
 * personne est membre de telle organisation a tel(s) niveau(x)
 * personne est en charge de tel dicastère
