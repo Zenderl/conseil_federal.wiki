@@ -36,6 +36,11 @@
 * nom
 * niveau
 
+### parti politique
+* nom
+* definition
+* orientation politique
+
 ### occupation
 * date debut
 * date fin
