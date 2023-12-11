@@ -7,7 +7,7 @@ Le modele rationnel developpe sur SQLite Studio a ete fait en se basant sur les 
 * Exercice (_pk_exercice_, annee_debut [INTEGER], annee_fin [INTEGER], _fk_fonction_)
 * Fonction (_pk_fonction_, nom, niveau)
 * Lieu (_pk_lieu_, nom, canton, langue)
-* Membre (_pk_membre_, annee_debut [INTEGER], annee_fin [INTEGER], fk_organisation, _fk_dicastere_, _fk_personne_, _fk_lieu_, _fk_exercice_)
+* Membre (_pk_membre_, annee_debut [INTEGER], annee_fin [INTEGER], fk_organisation, _fk_dicastere_, _fk_personne_, _fk_lieu_, _fk_exercice_, _fk_parti_politique_)
 * Naissance (_pk_naissance_, date_de_naissance [TEXT, format ISO], _fk_lieu_, _fk_personne_)
 * Occupation (__pk_occupation_, annee_debut [INTEGER], annee_fin [INTEGER], _fk_metier_, _fk_personne_)
 * Organisation (_pk_organisation_, nom, definition, niveau_politique, _fk_lieu_)
@@ -15,3 +15,4 @@ Le modele rationnel developpe sur SQLite Studio a ete fait en se basant sur les 
 * domaine (_pk_domaine_, nom, definition)
 * metier (_pk_metier_, nom, definition, _fk_groupe_)
 * groupe (_pk_groupe_, definition)
+* parti_politique (_pk_parti_politique_, nom. definition, orientation_politique)
