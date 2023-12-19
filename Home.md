@@ -22,6 +22,7 @@ au fil de l'histoire de la Confederation suisse les partis représentés dans l'
 
 ### refelexions sur la methode de recherche
 Ce wiki est le résultat d'un exercice et pour cette raison la, seul une partie réduite de la population etudiee a ete inclue dans la base de donnees. Ce manque de donnees a comme effet de tronquer les resultats obtenus, il est des lors difficile d'obtenir des reponses probante si une minorite de la population est analysee. c'est pour cela que les reponses sont a prendre avec du recul, en tenant compte de ce parametre.
+La base de donnees presentee dans cet exercice comprend 30 personnes, selon une repartition en fonction des siecles en tenant aussi compte de l'origine regionale et du parti. Cette base de donnees doit etre prise avec du recul car les certains partis sont surepresentes ou inversement. Comme complement a cette recherchre, nous pouvons nous baser sur le tableau de statistiques selon le canton et le parti present sur la page wikipedia listant la population.
 
 ### questions de recherches
 * est-ce qu'il existe des similitudes entre les partis politiques et les régions linguistiques des elus ?
