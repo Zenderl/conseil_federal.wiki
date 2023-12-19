@@ -20,6 +20,9 @@ au fil de l'histoire de la Confederation suisse les partis représentés dans l'
 * PLR, Parti liberal-radical, fonde en 2009 de la fusion entre Parti radical democratique et le Parti liberal suisse, se positionne comme centre a centre-droit
 * LC, Le Centre fonde en 2021 de la fusion entre le Parti bourgeois democrate et le Parti democrate chretien, se positionne comme centre a centre-droite
 
+### refelexions sur la methode de recherche
+Ce wiki est le résultat d'un exercice et pour cette raison la, seul une partie réduite de la population etudiee a ete inclue dans la base de donnees. Ce manque de donnees a comme effet de tronquer les resultats obtenus, il est des lors difficile d'obtenir des reponses probante si une minorite de la population est analysee. c'est pour cela que les reponses sont a prendre avec du recul, en tenant compte de ce parametre.
+
 ### questions de recherches
 * est-ce qu'il existe des similitudes entre les partis politiques et les régions linguistiques des elus ?
 * est-ce que les elus sont necessairement passes par des executifs ou est-ce qu'une experience dans un parlement suffit?
