@@ -15,6 +15,7 @@ au fil de l'histoire de la Confederation suisse les partis représentés dans l'
 * PS, Parti socialiste fonde en 1888, se positionne comme centre-gauche a gauche
 * PAI, Parti des paysans artisans et independants, fonde en 1911 (1936 comme parti national) disparait en 1971, se positionne comme droite a extreme-droite
 * PLS, Parti liberal suisse, fonde en 1913 disparait en 2009, se positionne comme centre-droite a droite
+* RN, Redressement national, fonde en 1936, se positionne a l'extreme droite
 * UDC, Union democratique du centre, fonde en 1971 de la fusion entre Parti des paysans artisans et independants et Parti democratique suisse, se positionne comme droite a extreme-droite
 * PBD, Parti bourgeois democrate, fonde en 2008 disparait en 2021, se positionne comme centre a centre-droite
 * PLR, Parti liberal-radical, fonde en 2009 de la fusion entre Parti radical democratique et le Parti liberal suisse, se positionne comme centre a centre-droit
