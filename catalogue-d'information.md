@@ -5,8 +5,9 @@
 ### personne
 * nom
 * prenom
-* date de mort
 * canton d'origine
+* sexe 
+* date de mort
 
 ### naissance
 * date de naissance
@@ -55,6 +56,7 @@
 ### formation
 * date début
 * date fin 
+* degré
 
 ### domaine
 * nom
