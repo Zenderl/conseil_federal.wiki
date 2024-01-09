@@ -9,5 +9,11 @@ Dans le cadre de ce projet, nous allons nous pencher sur les membres du Conseil 
 
 * [liste des Conseillers federaux](https://github.com/Zenderl/conseil_federal/wiki/liste_Conseil_federal)
 * [catalogue d'informations](https://github.com/Zenderl/conseil_federal/wiki/catalogue-d'information)
+
+## creation de la base de donnees
 * [modele rationnel](https://github.com/Zenderl/conseil_federal/wiki/modele_rationnel)
 * [commentaire modele conceptuel](https://github.com/Zenderl/conseil_federal/wiki/commentaire-sur-le-modele-conceptuel)
+
+## requetes sur la base de donnees
+
+## recuperation et analyse de donnees existantes
