@@ -1,6 +1,6 @@
 # catalogue d'information
 
-## objet - membres de Conseil federal
+## objet - membres du Conseil fédéral
 
 ### personne
 * nom
@@ -18,18 +18,18 @@
 
 ### organisation 
 * nom
-* definition
+* définition
 * niveau politique
 
 ### membre
-* date debut
+* date début
 * date fin
 
-### dicastere
+### dicastère
 * nom
 
 ### exercice
-* date de but
+* date début
 * date fin
 
 ### fonction
@@ -38,31 +38,31 @@
 
 ### parti politique
 * nom
-* definition
+* définition
 * orientation politique
 
 ### occupation
-* date debut
+* date début
 * date fin
 
 ### metier
 * nom
-* definition
+* définition
 
 ### groupe
-* definition
+* définition
 
 ### formation
-* date debut
+* date début
 * date fin 
 
 ### domaine
 * nom
-* definition
+* définition
 
 ### relations entre objets
 * personne est originaire de tel lieu
-* personne est au Conseil federal avec telle(s) personnes
+* personne est au Conseil fédéral avec telle(s) personnes
 * personne a telle formation et telle occupation
 * personne est membre de tel parti politique
 * personne a membre de telle organisation parlement et executif
