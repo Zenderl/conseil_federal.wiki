@@ -7,7 +7,7 @@ Dans le cadre de ce projet, nous allons nous pencher sur les membres du Conseil 
 
 ## phase exploratoire
 
-* [liste des Conseillers federaux](https://github.com/Zenderl/conseil_federal/wiki/liste_Conseil_federal)
+* [liste des Conseillers federaux](https://github.com/Zenderl/conseil_federal/wiki/liste-Conseil-federal)
 * [catalogue d'informations](https://github.com/Zenderl/conseil_federal/wiki/catalogue-d'information)
 * [commentaires sur la recherche et la population](https://github.com/Zenderl/conseil_federal/wiki/commentaires-sur-la-recherche-et-la-population)
 * [problematique et questionnements](https://github.com/Zenderl/conseil_federal/wiki/probl%C3%A9matique-et-questionnement)
