@@ -1,6 +1,6 @@
 # Commentaires sur la recherche et la population
 
-## refelexions sur la methode de recherche
+## reflexions sur la methode de recherche
 Ce wiki est le résultat d'un exercice et pour cette raison la, seul une partie réduite de la population etudiee a ete inclue dans la base de donnees. Ce manque de donnees a comme effet de tronquer les resultats obtenus, il est des lors difficile d'obtenir des reponses probante si une minorite de la population est analysee. c'est pour cela que les reponses sont a prendre avec du recul, en tenant compte de ce parametre.
 La base de donnees presentee dans cet exercice comprend 30 personnes, selon une repartition en fonction des siecles en tenant aussi compte de l'origine regionale et du parti. Cette base de donnees doit etre prise avec du recul car les certains partis sont surepresentes ou inversement. Comme complement a cette recherchre, nous pouvons nous baser sur le tableau de statistiques selon le canton et le parti present sur la [page wikipedia listant la population](https://fr.wikipedia.org/wiki/Liste_des_conseillers_f%C3%A9d%C3%A9raux_de_Suisse#Cantons_et_partis_repr%C3%A9sent%C3%A9s).
 
