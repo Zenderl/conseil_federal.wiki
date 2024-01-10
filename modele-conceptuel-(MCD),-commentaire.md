@@ -8,6 +8,20 @@ tout être humain. Dans l'exercice present il s'agit des être humains composant
 nom, prenom le sexe, canton d'origine, pour certain.e.s la date de mort. Il s'agit d'une classe objet (persistent item)
 par exemple : Baume-Schneider, Elisabeth, Jura
 
+## naissance
+il s'agit d'indiquer la date de naissance d'un.e individu.
+
+### proprietes
+date de naissance, il sagit d'une classe temporelle (temporal entity). 
+Par exemple "Jean-Daniel Druey est né le 12 avril 1799"
+
+## lieu
+cette classe permet de notifier les lieux auxquels sont liés les individus que ce soit par leur naissance ou leur engagement dans un mandat politique. cela permet egalement de renseigner sur les régions linguistiques représentées au Conseil fédéral.
+
+### proprietes
+nom, canton, langue,  il s'agit d'une classe objet (persistent item), 
+exemple " Eveline Widmer-Schlumpf est née à Felsberg dans le canton des Grison, région allémanique"
+
 ## Occupation
 il s'agit de la durée durant laquelle une des personne aura exercée un metier
 
@@ -43,4 +57,12 @@ annee debut, annee fin, il s'agit d'une classe temporelle (temporal entity). par
 il s'agit d'une classe permettant de renseigner sur les dicasteres et leur membres au Conseil federal.
 
 ### proprietes
-nom, 
+nom,  il s'agit d'une classe objet (persistent item)
+par exemple " Gustave Ador a occupé le dicastère politique fédéral lors de son mandat au Conseil fédéral"
+
+## parti politique
+il s'agit de renseigner sur le parti politique (ou les partis) auquel un individu a appartenu durant sa carrière. sans information sur l'année d'engagement ou de fin, nous avons noté généralement comme date de début la première mention politique (mandat ou jeunesse) et la date de fin avec la mort de la personne, sauf information contraire.
+
+### proprietes
+nom, définition, orientation politique,  il s'agit d'une classe objet (persistent item)
+par exemple "Stefano Franscini a été membre du PRD, parti de centre droite"
