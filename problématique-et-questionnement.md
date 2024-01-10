@@ -2,7 +2,9 @@
 
 ## problematique 
 
-afin de determiner les simimlitudes que l'on peut voir avec les membres du Conseil federal, nous avons decide d'un certains nombres de classes, et leurs proprietes. ces differentes classes vont permettre de comparer de maniere structures les Conseillers federaux. 
+le gouvernement suisse est composé de membres venant de canton et d'horizons politico-professionnels différents, cet aspect, ainsi que le fait que ces politicien.ne.s sont issu.e.s de parlements de milice et qu'aucun.e n'est censé être un.e politicien.ne professionnel.le, sont des particularités du système politique suisse. contrairement à la France, ce système rompt avec le profil d'énarque de ses dirigeant.e.s politiques. Cette particularité, comme la profession des membres du Conseil fédéral sont des éléments souvent mis en avant par la Suisse afin de se différencier des autres démocratie et systèmes politiques, prenons par exemple l'ancien président, Guy Parmelin qui est vigneron de formation. cela est également souvent repris dans les médias et la culture populaire comme une spécificité hélvétique et la marque que ce gouvernement n'est pas formaté par une haute école.
+
+la présente étude a pour but d'essayer de déterminer le profil type d'un.e individu au Conseil féféral et de ainsi présenter une vision différente du gouvernement suisse. est-il si différent et spécifique face aux autres gouvernements, européens notamment, ou peut-on également définir des profils types d'un.e élu.e fédéral.e. afin de determiner ces simimlitudes que l'on peut voir avec les membres du Conseil fédéral, nous avons decidé d'un certains nombres de classes, et leurs propriétés permettant de comparer de maniere structurée les Conseillers federaux et leurs différents profils. Ces prorpiétés s'appuyent tant sur la région linguistique, la formation et la profession, l'engagement dans un parti que les différents mandats politiques occupés par les individus.
 
 ## questions de recherche
 * est-ce qu'il existe des similitudes entre les partis politiques et les régions linguistiques des elus ?
