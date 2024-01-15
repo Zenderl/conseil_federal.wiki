@@ -58,7 +58,7 @@ from membre m
 	left join fonction f2  
 	on (e.fk_fonction=f2.pk_fonction)
 where o.nom ='conseil_national' or o.nom ='conseil_des_etats' or o.nom ='diete'
-GROUP BY organisation, nom_elu, prenom_elu -- permet de pas mettre de doublon d'organisations, mais attention on a pas d'infos claires sur l'époque
+GROUP BY organisation, nom_elu, prenom_elu
 order by p.nom ASC
 ```
 
