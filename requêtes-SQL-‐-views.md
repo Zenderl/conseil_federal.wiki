@@ -102,7 +102,9 @@ order by degre DESC ;
 ```
 
 
-exemple de la notio des requetes SQL pour le wiki
-``` sql
+## exemple de la notation des requetes SQL pour le wiki
+cet élément n'est pas une requête sur ma base de données, mais me sert d'aide mémoire pour la mise en forme des requêtes sur ce wiki
+
+'``` sql
 select exemple
-```
+```'
