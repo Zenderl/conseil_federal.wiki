@@ -1,7 +1,5 @@
-exemple de requetes SQL sur ma base de donnees
-``` sql
-select exemple
-```
+# requêtes SQL - views
+la présente page regroupe les requêtes SQL réalisées pour les views présentent sur mon fichier 
 
 question 1 sur les régions linguistiques et les partis politiques
 ```sql
@@ -85,4 +83,10 @@ from personne p
 where o.niveau_politique='national' AND  o.nom !='conseil_federal' 
 group by elu 
 order by degre DESC ;
+```
+
+
+exemple de la notio des requetes SQL pour le wiki
+``` sql
+select exemple
 ```
