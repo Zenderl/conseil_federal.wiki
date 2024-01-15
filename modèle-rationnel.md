@@ -1,4 +1,4 @@
-# modele rationnel
+# modèle rationnel
 
 Le modèle rationnel developpé sur SQLite Studio a été fait en se basant sur les informations de [cette page](https://phn-wiki.ish-lyon.cnrs.fr/doku.php?id=intro_histoire_numerique:modele_logique) afin de les appliquer sur le [catalogue d'information](https://github.com/Zenderl/conseil_federal/wiki/catalogue-d'information) défini pour ce wiki, grâce au [modèle conceptuel](https://github.com/Zenderl/conseil_federal/wiki/modele-conceptuel-(MCD),-commentaire) qui nous a permis de mieux se représenter la base de données à coder.
 
