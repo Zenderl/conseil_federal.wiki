@@ -106,5 +106,5 @@ order by degre DESC ;
 cet élément n'est pas une requête sur ma base de données, mais me sert d'aide mémoire pour la mise en forme des requêtes sur ce wiki
 
 '``` sql
-select exemple
-```'
+'select exemple
+'```
