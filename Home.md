@@ -7,6 +7,8 @@ Le projet presenté sur ce wiki se base sur une démarche exploratoire, avec pou
 Nous allons nous baser sur le concept du [diagramme de classe](https://fr.wikipedia.org/wiki/Diagramme_de_classes) afin de délimiter un certain nombres de proprietés propres aux individus etudié.e.s. Ces prorietés repondent à une approche prosoprographiques, répertoriant ainsi les caractéristiques des individus afin de mettre en évidence des profils biographiques et de leur parcours politiques et professionnels.
 
 
+***
+
 ## phase exploratoire
 
 * [liste des Conseillers fédéraux](https://github.com/Zenderl/conseil_federal/wiki/liste-Conseil-federal)
