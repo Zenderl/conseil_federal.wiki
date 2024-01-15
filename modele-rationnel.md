@@ -1,6 +1,6 @@
 # modele rationnel
 
-Le modele rationnel developpe sur SQLite Studio a ete fait en se basant sur les informations de [cette page](https://phn-wiki.ish-lyon.cnrs.fr/doku.php?id=intro_histoire_numerique:modele_logique)
+Le modèle rationnel developpé sur SQLite Studio a été fait en se basant sur les informations de [cette page](https://phn-wiki.ish-lyon.cnrs.fr/doku.php?id=intro_histoire_numerique:modele_logique) et sur le catalogue d'information défini pour ce wiki
 
 * Personne (_pk_personne_, nom, prenom, canton_d'origine, sexe, date_de_mort [TEXT, format ISO])
 * Dicastere (_pk_dicastere_, nom)
