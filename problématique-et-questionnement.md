@@ -6,6 +6,7 @@ le gouvernement suisse est composé de membres venant de canton et d'horizons po
 
 la présente étude a pour but d'essayer de déterminer le profil type d'un.e individu au Conseil féféral et de ainsi présenter une vision différente du gouvernement suisse. est-il si différent et spécifique face aux autres gouvernements, européens notamment, ou peut-on également définir des profils types d'un.e élu.e fédéral.e. afin de determiner ces simimlitudes que l'on peut voir avec les membres du Conseil fédéral, nous avons decidé d'un certains nombres de classes, et leurs propriétés permettant de comparer de maniere structurée les Conseillers federaux et leurs différents profils. Ces prorpiétés s'appuyent tant sur la région linguistique, la formation et la profession, l'engagement dans un parti que les différents mandats politiques occupés par les individus.
 
+***
 ## questions de recherche
 * est-ce qu'il existe des similitudes entre les partis politiques et les régions linguistiques des elus ?
 * est-ce que les elus sont necessairement passes par des executifs ou est-ce qu'une experience dans un parlement suffit?
