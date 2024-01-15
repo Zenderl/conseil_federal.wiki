@@ -61,3 +61,11 @@ where o.nom ='conseil_national' or o.nom ='conseil_des_etats' or o.nom ='diete'
 GROUP BY organisation, nom_elu, prenom_elu -- permet de pas mettre de doublon d'organisations, mais attention on a pas d'infos claires sur l'époque
 order by p.nom ASC
 ```
+
+## indexe des conditions utiles
+cela permet de retrouver facilement les conditions et leur notations en fonction des requêtes à préparer.
+* where ='xx' cela permet de dire que l'on veut les valeurs qui sont égales aux éléments renseignés. a noter que quand les valeurs sont des chaines de caractères, il faut noter l'information entre des guillements simple, alors que s'il s'agit de nombre (valeur INTEGER) les guillemets ne sont pas utile.
+* where xx AND yy cela permet de recentrer la condition sur le fait que le résulter doit obligatoirement contenir les deux éléments notés.
+* where xx IN ('zz', 'hh') cela permet de rassembler dans la conditions plusieurs éléments, une des équivalence serait le OR mais quand il y a un grand nombre d'éléments inclus cette notation est plus simple à traiter dans le codage.
+* order by ASC/DESC cela permet d'ordonner les résultats selon un ordre ascendant ou descendant à choix, ce qui permet un tris alphabétique pour des données textuelles ou chronologique pour des dates.
+* group by xx cela permet d'éviter les doublons dans les résultats de la requêtes, par exemple quand un individu à été responsable de plusieurs dicastères différents durant son mandat au Conseil féféral.
