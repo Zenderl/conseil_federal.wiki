@@ -11,14 +11,14 @@ Nous allons nous baser sur le concept du [diagramme de classe](https://fr.wikipe
 
 ## phase exploratoire
 
-* [liste des Conseillers fédéraux](https://github.com/Zenderl/conseil_federal/wiki/liste-Conseil-federal)
+* [liste des Conseiller.ère.s fédéraux](https://github.com/Zenderl/conseil_federal/wiki/liste-Conseil-federal)
 * [catalogue d'informations](https://github.com/Zenderl/conseil_federal/wiki/catalogue-d'information)
 * [commentaires sur la recherche et la population](https://github.com/Zenderl/conseil_federal/wiki/commentaires-sur-la-recherche-et-la-population)
-* [problematique et questionnements](https://github.com/Zenderl/conseil_federal/wiki/probl%C3%A9matique-et-questionnement)
+* [problématique et questionnements](https://github.com/Zenderl/conseil_federal/wiki/probl%C3%A9matique-et-questionnement)
 
 ## création de la base de données
-* [modele rationnel](https://github.com/Zenderl/conseil_federal/wiki/modele_rationnel)
-* [commentaire modele conceptuel](https://github.com/Zenderl/conseil_federal/wiki/modele-conceptuel-(MCD),-commentaire)
+* [modèle rationnel](https://github.com/Zenderl/conseil_federal/wiki/modele_rationnel)
+* [commentaires sur le modèle conceptuel](https://github.com/Zenderl/conseil_federal/wiki/modele-conceptuel-(MCD),-commentaire)
 
 ## requêtes sur la base de donnees
 * [questions de recherche sous forme de requêtes SQL](https://github.com/Zenderl/conseil_federal/wiki/requ%C3%AAtes-SQL-%E2%80%90-views)
