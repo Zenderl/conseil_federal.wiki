@@ -1,6 +1,6 @@
-# problematique et questions de recherche
+# problématique et questions de recherche
 
-## problematique 
+## problématique 
 
 le gouvernement suisse est composé de membres venant de canton et d'horizons politico-professionnels différents, cet aspect, ainsi que le fait que ces politicien.ne.s sont issu.e.s de parlements de milice et qu'aucun.e n'est censé être un.e politicien.ne professionnel.le, sont des particularités du système politique suisse. contrairement à la France, ce système rompt avec le profil d'énarque de ses dirigeant.e.s politiques. Cette particularité, comme la profession des membres du Conseil fédéral sont des éléments souvent mis en avant par la Suisse afin de se différencier des autres démocratie et systèmes politiques, prenons par exemple l'ancien président, Guy Parmelin qui est vigneron de formation. cela est également souvent repris dans les médias et la culture populaire comme une spécificité hélvétique et la marque que ce gouvernement n'est pas formaté par une haute école.
 
