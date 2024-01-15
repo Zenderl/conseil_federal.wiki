@@ -1,5 +1,5 @@
 # modele conceptuel MCD, commentaire
-ce document regroupe le commentaire de mon modèle conceptuel en se basant sur le modèle MCD importer sur github ainsi que mon [catalogue d'information](https://github.com/Zenderl/conseil_federal/wiki/catalogue-d'information). le MCD se divise entre les classe d'objet qui sont des persistent item (en rose dans le modèle conceptuel) et les classes temporelle qui sont des temporal entity (en vert dans le modèle conceptuel). 
+ce document regroupe le commentaire de mon modèle conceptuel en se basant sur le modèle MCD importer sur github ainsi que mon [catalogue d'information](https://github.com/Zenderl/conseil_federal/wiki/catalogue-d'information). le MCD se divise entre les classe d'objet qui sont des _persistent item_ (en rose dans le modèle conceptuel) et les classes temporelle qui sont des _temporal entity_ (en vert dans le modèle conceptuel). 
 
 ![MCD](https://github.com/Zenderl/conseil_federal/assets/147406985/d36036bb-f12b-4c3e-8855-dc73e252e644)
 
