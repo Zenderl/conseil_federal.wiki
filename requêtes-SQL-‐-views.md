@@ -1,7 +1,10 @@
 # requêtes SQL - views
-la présente page regroupe les requêtes SQL réalisées pour les views présentent sur mon fichier 
+la présente page regroupe les requêtes SQL réalisées pour les views présentent sur mon fichier _base de données_. afin de compléter ce document, les requêtes sont documentées et commentées sur cette page. 
 
-question 1 sur les régions linguistiques et les partis politiques
+## question 1 sur les régions linguistiques et les partis politiques
+cette requêtes permet d'interroger la base de données sur l'origine linguistique des élu.e.s et leur affiliation politique.
+Pour ce faire, différentes _tables_ sont jointes, à savoir _membre_, _parti_politique_, _personne_, _naissance _et _lieu _. La table membre sert de pivot pour la requêtes car elle est, excepté pour la naissance, l'élément de ralliement dans le modèle conceptuel. ces jointures permettent ensuite de séléctionner uniquement les lieux dont la langue est le français et de grouper les individus selon leur nom, afin d'éviter des doublons. 
+cela permet d'avoir facilement une vue d'ensemble sur les partis politiques dont font partient les élu.e.s francophones, pour aller plus loin dans le traitement des données et afin de faciliter l'analyse, nous pouvons appliquer la fonction _COUNT_ à cette requêtes. cette fonction, ainsi que d'autres assez récurrentes, sont regroupées dans une autre page dédiées sur ce wiki.
 ```sql
 create view v_Q1_parti_politique_et_region_linguistique as
 select p.nom as elu, l.langue, p2.nom as parti_politique, m.annee_debut as epoque, p.sexe as genre
