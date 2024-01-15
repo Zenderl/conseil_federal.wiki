@@ -1,8 +1,8 @@
 # requêtes récurrentes 
 la présente page permet de collecter les requêtes récurrentes utilisées dans l'exercice ainsi que celle plus complexe (que ce soit dans la logique de codage ou dans les jointures et conditions nécessaire).
 
-## requête sur une view existente
-cette requête me permet de questionner une requête existente afin de proposer d'autres conditions et de ne pas surcharger mon codage. dans le cas ci-dessous je me base sur la question 1 des élu.e.s francophone et je regarde dans ces individus quelle est la part de femme et quels sont leur partis.
+## requête sur une view existante
+cette requête me permet de questionner une requête existante afin de proposer d'autres conditions et de ne pas surcharger mon codage. dans le cas ci-dessous je me base sur la question 1 des élu.e.s francophone et je regarde dans ces individus quelle est la part de femme et quels sont leur partis.
 Pour ce faire, la requête n'est pas complexe et ne nécessite pas de jointure, l'intérêt étant dans l'interrogation d'une requête existante plutôt que dans la création de jointure.
 
 ``` sql
