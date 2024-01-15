@@ -103,8 +103,8 @@ order by degre DESC ;
 
 
 ## exemple de la notation des requetes SQL pour le wiki
-cet élément n'est pas une requête sur ma base de données, mais me sert d'aide mémoire pour la mise en forme des requêtes sur ce wiki
+cet élément n'est pas une requête sur ma base de données, mais me sert d'aide mémoire pour la mise en forme des requêtes sur ce wiki. il faut mettre trois accents grave suivis de la mention 'sql' (cela permet de faire une mise en page couleur et semblable au logiciel de code), un retour à la ligne où est notée la requête, suivie d'un nouveau retour à la ligne où sont notés à nouveau tros accents graves
 
-'``` sql
-'select exemple
-'```
+``` sql
+select exemple
+```
