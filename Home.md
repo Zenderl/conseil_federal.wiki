@@ -21,7 +21,7 @@ Nous allons nous baser sur le concept du [diagramme de classe](https://fr.wikipe
 * [commentaire modele conceptuel](https://github.com/Zenderl/conseil_federal/wiki/modele-conceptuel-(MCD),-commentaire)
 
 ## requêtes sur la base de donnees
-* [questions de recherche sous forme de requêtes SQL](https://github.com/Zenderl/conseil_federal/wiki/requetes-SQL)
+* [questions de recherche sous forme de requêtes SQL](https://github.com/Zenderl/conseil_federal/wiki/requ%C3%AAtes-SQL-%E2%80%90-views)
 * [requêtes SQL récurrentes](https://github.com/Zenderl/conseil_federal/wiki/requ%C3%AAtes-SQL-%E2%80%90-requ%C3%AAtes-r%C3%A9currentes)
 
 ## récuperation et analyse de données existantes
