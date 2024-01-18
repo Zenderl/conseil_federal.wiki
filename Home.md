@@ -17,7 +17,7 @@ Nous allons nous baser sur le concept du [diagramme de classe](https://fr.wikipe
 * [problématique et questionnements](https://github.com/Zenderl/conseil_federal/wiki/probl%C3%A9matique-et-questionnement)
 
 ## création de la base de données
-* [modèle rationnel](https://github.com/Zenderl/conseil_federal/wiki/modele_rationnel)
+* [modèle rationnel](https://github.com/Zenderl/conseil_federal/wiki/mod%C3%A8le-rationnel)
 * [commentaires sur le modèle conceptuel](https://github.com/Zenderl/conseil_federal/wiki/modele-conceptuel-(MCD),-commentaire)
 
 ## requêtes sur la base de donnees
