@@ -1,5 +1,5 @@
 # modele conceptuel MCD, commentaire
-ce document regroupe le commentaire de mon modèle conceptuel en se basant sur le modèle MCD importer sur github ainsi que mon [catalogue d'information](https://github.com/Zenderl/conseil_federal/wiki/catalogue-d'information). le MCD se divise entre les classe d'objet qui sont des _persistent item_ (en rose dans le modèle conceptuel) et les classes temporelle qui sont des _temporal entity_ (en vert dans le modèle conceptuel). 
+ce document regroupe le commentaire de mon modèle conceptuel en se basant sur le modèle MCD importer sur github ainsi que mon [catalogue d'information](https://github.com/Zenderl/conseil_federal/wiki/catalogue-d'information). le MCD se divise entre les classe d'objet qui sont des _persistent item_ (en rose dans le modèle conceptuel) et les classes temporelle qui sont des _temporal entity_ (en vert dans le modèle conceptuel). les différentes classes sont reliées entre elles par des relations basées sur le mode 0..n > 1. dans la plupart des cas, les relations partent d'une classe temporelle vers une classe d'objet, cela permet de mieux concevoir le rôle de pivot qu'occupe ces classes temporelles. il y a néanmoins une exception avec les classes _metier_ et _groupe_ qui font une relation entre deux classes d'objets.
 
 ![MCD](https://github.com/Zenderl/conseil_federal/assets/147406985/d36036bb-f12b-4c3e-8855-dc73e252e644)
 
@@ -13,7 +13,8 @@ nom, prénom, sexe, canton d'origine, pour certain.e.s la date de mort. Il s'agi
 par exemple "Elisabeth Baume-Schneider est une femme et vient du Jura"
 
 ## naissance
-il s'agit d'indiquer la date de naissance d'un.e individu, cela permet de définir les époques étudiées.
+il s'agit d'indiquer la date de naissance d'un.e individu, cela permet de définir les époques étudiées. 
+cette classe temporelle est en relation avec la classe _personne_ et la classe _lieu_ afin de pouvoir renseigner la date et le lieu de naissance
 
 > ### proprietes
 date de naissance, il sagit d'une classe temporelle (temporal entity). 
@@ -28,13 +29,15 @@ par exemple " Eveline Widmer-Schlumpf est née à Felsberg dans le canton des Gr
 
 ## Occupation
 il s'agit de la durée durant laquelle une des personne aura exercée un metier. Cela permet de voir les progressions professionnels des individus suivant les époques.
+cette classe temporelle est en relation avec les classes _personne_ et _metier_ afin de renseigner la durée d'occupation d'un certain métier. cette classe permet d'être le point de jonction entre deux classe d'objets.
 
 > ### proprietes 
 année de début et de fin dans cette profession, il sagit d'une classe temporelle (temporal entity). 
 Par exemple "Numan Droz a ete graveur entre 1859 et 1862".
 
 ## metier
-Un métier ou tout autre type d'occupation. cela permet de faire une ébauche de CV des individus et voir leur parcours professionnel.
+Un métier ou tout autre type d'occupation. cela permet de faire une ébauche de CV des individus et voir leur parcours professionnel. 
+cette classe d'objets est en relation avec la classe _groupe_ qui permet de spécifier le métier en question et d'en permettre une meilleure classification.
 
 > ### proprietes 
 nom, définition. Il s'agit d'une classe objet (persistent item).
@@ -49,6 +52,7 @@ Par exemple " Herman Obrecht, greffier et Joseph Anton Schobinger, architecte, t
 
 ## formation 
 il s'agit de la durée durant laquelle une des personne aura suivie une formation et quel degré de diplôme elle aura obtenue. cela permet d'établir une représentation des niveaux de formation obtenus par les membres du Conseil fédéral.
+cette classe temporelle est en relation avec les classes _personne_ et _domaine_, elle permet d'être le point de jonction entre une formation et une personne en renseignant sur sa durée.
 
 > ### proprietes
 année de début, de fin et le degré du diplôme de cette formation, il sagit d'une classe temporelle (temporal entity). Par exemple "Henry Druey a fait entre 1818 et 1820 une formation en droit et a obtenu un master."
@@ -62,6 +66,7 @@ par exemple "Numa Droz s'est forme comme graveur dans l'horlogerie."
 
 ## membre
 il s'agit d'une des deux classes les plus centrales dans le MCD, elle permet de renseigner sur les différents mandats et les fonctions propres à ces mandats. 
+en tant que classe centrale de ce MCD, elle a plusieurs relations avec des classes d'objets afin de renseigner sur les différents mandats ou fonctions exercé.e.s par un individus. dans les relations on retrouve les classes _dicastere_, _organisation_ et _parti_politique_.
 
 > ### proprietes
 année début, année fin, il s'agit d'une classe temporelle (temporal entity). 
@@ -90,6 +95,7 @@ par exemple "Stefano Franscini a été membre du PRD, parti de centre-gauche a c
 
 ## exercice
 il s'agit d'indiquer la durée d'une fonction spécifique occupée par un.e individu lors d'un mandat politique. Cela permet de visualiser les différentes fonctions et leur niveau politique, voir évolution, occupées par une personne.
+cette classe temporelle est en relation avec les classes _membre_ et _fonction_ permettant ainsi de complexifier le profil d'un individu en y rajoutant la durée des fonctions exercées selon les mandats.
 
 > ### proprietes
 années début et de fin, il s'agit d'une classe temporelle (temporal entity).
