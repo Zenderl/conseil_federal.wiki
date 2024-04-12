@@ -20,7 +20,7 @@ pq:P582 ?endTime.
 BIND(REPLACE(str(?startTime), "(.)([0-9]{4})(.)", "$2") AS ?startYear)
 BIND(REPLACE(str(?birthDate), "(.)([0-9]{4})(.)", "$2") AS ?birthYear)
 
-FILTER (?startYear > '1848')
+FILTER (?startYear > '1950')
 
 SERVICE wikibase:label { bd:serviceParam wikibase:language "en" }
 }
