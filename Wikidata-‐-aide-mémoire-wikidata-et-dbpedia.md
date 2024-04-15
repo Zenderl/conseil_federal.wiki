@@ -1,5 +1,44 @@
 # aide mémoire wikidata et dbpedia
 
+## jupyterlab
+quand on débute un carnet, il est important d'importer les librairies nécessaires aux requêtes 
+``` sparql
+from SPARQLWrapper import SPARQLWrapper, SPARQLWrapper2, JSON, TURTLE, XML, RDFXML
+
+import pandas as pd
+import matplotlib.pyplot as plt
+import numpy as np
+
+### Librairies déjà installées avec Python
+import pprint
+import csv
+import sys
+
+import sqlite3 as sql
+
+import time
+import datetime
+from dateutil import parser
+
+from importlib import reload
+from shutil import copyfile
+
+### Importer un module de fonctions crées ad hoc
+##  ATTENTION : le fichier 'sparql_functions.py' doit se trouver 
+#   dans un dossier qui se situe dans le chemin ('path') de recherche
+#   vu par le présent carnet Jupyter afin que
+#   l'importation fonctionne correctement
+
+# Add parent directory to the path
+sys.path.insert(0, '..')
+
+### If you want to add the parent-parent directory,
+sys.path.insert(0, '../..')
+
+
+import sparql_functions as spqf
+```
+
 ## requête wikidata
 cette requête permet de demandes des informations sur les propriétés de ma population.
 dans le langage sparql il ne faut pas oublier de mettre un ? davant les propriétés et les conditions principale (_where_) sont encadrées par {...}
