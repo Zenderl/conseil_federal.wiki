@@ -26,6 +26,7 @@ SERVICE wikibase:label { bd:serviceParam wikibase:language "en" }
 }
 ORDER BY ?startYear
 LIMIT 1500
+```
 
 cette requête fait partie de l'exercice distribution des naissances. elle me permet de collecter les informations sur ma population en vue de réaliser des graphiques sur la répartition des naissances. il s'agit d'un exercice pour se familiariser avec l'analyse de données et les démarches à suivre. Pour mon travail, cette question n'a pas beaucoup de pertinence, car je ne propose pas une analyse de répartiton des naissances pour tous les individus, si on restreignait pour voir par région cela aurait plus de sens.
 ``` spaql
@@ -47,3 +48,4 @@ SELECT DISTINCT ?item  ?itemLabel  ?gender ?year
           SERVICE wikibase:label { bd:serviceParam wikibase:language "en" }
         } 
      ORDER BY ?year
+```
