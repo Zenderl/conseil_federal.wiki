@@ -19,13 +19,22 @@ on a besoin des propriétés suivantes
 * prénom P735
 
 
-### d'une ou plus analyses bivariées (présentée aujourd'hui et que nous reprendrons au prochain cours)
+### d'une ou plus analyses bivariées
 Un exemple d'analyse bivariée serait de voir la répartition des femmes suivant les partis
 on a besoin des propriétés suivantes 
 * genre P21
 * nom du parti P102
 * nom P734
 * prénom P735
+* (date de naissance P569 ?)
+
+Un exemple d'analyse bivariée serait de voir la répartition des femmes suivant les partis et la région linguistique
+on a besoin des propriétés suivantes 
+* genre P21
+* nom du parti P102
+* nom P734
+* prénom P735
+* langue P1412
 * (date de naissance P569 ?)
 
 Un autre exemple serait de voir la répartition des partis selon les cantons
