@@ -28,15 +28,6 @@ on a besoin des propriétés suivantes
 * prénom P735
 * (date de naissance P569 ?)
 
-Un exemple d'analyse bivariée serait de voir la répartition des femmes suivant les partis et la région linguistique
-on a besoin des propriétés suivantes 
-* genre P21
-* nom du parti P102
-* nom P734
-* prénom P735
-* langue P1412
-* (date de naissance P569 ?)
-
 Un autre exemple serait de voir la répartition des partis selon les cantons
 on a besoin des propriétés suivantes 
 * nom P734
@@ -70,4 +61,15 @@ on a besoin des propriétés suivantes
 * **type de mandat**
 * **canton** (est-ce que c'est important ou ca complique trop)
 le problème c'est que wikidata ne donne pas d'infos sur les occupations politiques autres que conseil fédéral ou conseil national
+
+### analyses multivariées
+
+Un exemple d'analyse bivariée serait de voir la répartition des femmes suivant les partis et la région linguistique
+on a besoin des propriétés suivantes 
+* genre P21
+* nom du parti P102
+* nom P734
+* prénom P735
+* langue P1412
+* (date de naissance P569 ?)
 
