@@ -33,7 +33,7 @@ on a besoin des propriétés suivantes
 * nom P734
 * prénom P735
 * nom du parti P102
-* **canton**
+* **canton** essayer de mettre pe electoral district P768
 * langue P1412 (si on veut aller plus loin)
 
 Si j'utilise que wikidata pour trouver des données, je peux remplacer l'analyse par canton en regardant la répartition linguistique suivant le genre.
