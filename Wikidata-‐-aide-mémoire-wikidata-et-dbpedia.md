@@ -80,7 +80,7 @@ SELECT DISTINCT ?item  ?itemLabel  ?gender ?year
           
           ?item wdt:P31 wd:Q5;  # Any instance of a human.
               wdt:P569 ?birthDate;
-                wdt:P21 ?gender.
+                wdt:P21 ?gender. # cette condition est la plus intéressante car elle permet de faire le tri pour l'analyse
         BIND(REPLACE(str(?birthDate), "(.*)([0-9]{4})(.*)", "$2") AS ?year)
         FILTER(xsd:integer(?year) > 1950 )
           
