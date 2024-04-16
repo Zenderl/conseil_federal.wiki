@@ -2,6 +2,7 @@
 
 ## jupyterlab
 quand on débute un carnet, il est important d'importer les librairies nécessaires aux requêtes. il faut ajouter à notre dossier local le document sparql_functions qui est importer dans les points de bases
+
 ``` sparql
 from SPARQLWrapper import SPARQLWrapper, SPARQLWrapper2, JSON, TURTLE, XML, RDFXML
 
