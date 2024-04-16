@@ -92,7 +92,7 @@ SELECT DISTINCT ?item  ?itemLabel  ?gender ?year
 cette requête permet de collecter les données pour créer une table personne pour ma population. Pour se faire, je vais chercher les conditions suivantes : item, nom, prénom, date de naissance, genre, genre uri
 J'ai un problème avec la requête car
 
-``` sarql
+``` sparql
 SELECT DISTINCT ?item ?nameLabel ?fisrtnameLabel  ?birthDate ?gender ?genderLabel
         WHERE {
             {
@@ -110,6 +110,24 @@ SELECT DISTINCT ?item ?nameLabel ?fisrtnameLabel  ?birthDate ?gender ?genderLabe
         BIND(REPLACE(str(?birthDate), "(.*)([0-9]{4})(.*)", "$2") AS ?year)
         FILTER(xsd:integer(?year) > 1950 )
           
+          SERVICE wikibase:label { bd:serviceParam wikibase:language "en" }
+        } 
+     ORDER BY ?year
+```
+
+Cette requête permet de trouver les métiers de ma population
+``` sparql
+SELECT DISTINCT ?item ?occupation ?occupationLabel
+        WHERE {
+            {
+         
+          {?item wdt:P39 wd:Q18510612} #p39 position held et Q18510612 pour conseil national
+            UNION
+            {?item wdt:P17 wd:Q39} # p17 country et Q39 switzerland
+              }
+          
+          ?item wdt:P31 wd:Q5;  # Any instance of a human.     
+                wdt:P106 ?occupation; # occupation          
           SERVICE wikibase:label { bd:serviceParam wikibase:language "en" }
         } 
      ORDER BY ?year
