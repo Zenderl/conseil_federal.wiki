@@ -1,5 +1,5 @@
 # wikidata - propriétés
-cette page permet de lister les propriétés de ma population, la [liste complète sous forme CSV](https://github.com/Zenderl/conseil_federal/blob/main/propri%C3%A9t%C3%A9s_CN.csv) est disponible sur l'onglet code
+cette page permet de lister les propriétés de ma population, la [liste complète sous forme CSV](https://github.com/Zenderl/conseil_federal/blob/main/propri%C3%A9t%C3%A9s_CN.csv) est disponible sur l'onglet code. les propriétés sont répertoriées entre 1848 et 2019, pour la suite des analyses la période va peut-être changer, mais il me semblait important de lister l'ensemble de la période d'existence du Conseil national
 
 ```spaqrl
 SELECT ?p ?propLabel ?eff
