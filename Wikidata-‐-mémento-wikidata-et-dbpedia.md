@@ -68,28 +68,7 @@ ORDER BY ?startYear
 LIMIT 1500
 ```
 
-cette requête fait partie de l'exercice distribution des naissances. elle me permet de collecter les informations sur ma population en vue de réaliser des graphiques sur la répartition des naissances. il s'agit d'un exercice pour se familiariser avec l'analyse de données et les démarches à suivre. Pour mon travail, cette question n'a pas beaucoup de pertinence, car je ne propose pas une analyse de répartiton des naissances pour tous les individus, si on restreignait pour voir par région cela aurait plus de sens.
-``` sparql
-SELECT DISTINCT ?item  ?itemLabel  ?gender ?year
-        WHERE {
-            {
-         
-          {?item wdt:P39 wd:Q18510612} #p39 position held et Q18510612 pour conseil national
-            UNION
-            {?item wdt:P17 wd:Q39} # p17 country et Q39 switzerland, cet UNION permet de restreindre les résultats uniquement à la Suisse
-              }
-          
-          ?item wdt:P31 wd:Q5;  # Any instance of a human.
-              wdt:P569 ?birthDate;
-                wdt:P21 ?gender. # cette condition est la plus intéressante car elle permet de faire le tri pour l'analyse
-        BIND(REPLACE(str(?birthDate), "(.*)([0-9]{4})(.*)", "$2") AS ?year)
-        FILTER(xsd:integer(?year) > 1950 )
-          
-          SERVICE wikibase:label { bd:serviceParam wikibase:language "en" }
-        } 
-     ORDER BY ?year
-```
-
+### requête pour la table person
 cette requête permet de collecter les données pour créer une table personne pour ma population. Pour se faire, je vais chercher les conditions suivantes : item, nom, prénom, date de naissance, genre, genre uri
 J'ai un problème avec la requête car
 
@@ -115,7 +94,7 @@ SELECT DISTINCT ?item ?nameLabel ?fisrtnameLabel  ?birthDate ?gender ?genderLabe
         } 
      ORDER BY ?year
 ```
-
+### requête pour la table occupation
 Cette requête permet de trouver les métiers de ma population
 ``` sparql
 SELECT DISTINCT ?item ?occupation ?occupationLabel
@@ -129,6 +108,29 @@ SELECT DISTINCT ?item ?occupation ?occupationLabel
           
           ?item wdt:P31 wd:Q5;  # Any instance of a human.     
                 wdt:P106 ?occupation; # occupation          
+          SERVICE wikibase:label { bd:serviceParam wikibase:language "en" }
+        } 
+     ORDER BY ?year
+```
+
+### distribution naissance et genre
+cette requête fait partie de l'exercice distribution des naissances. elle me permet de collecter les informations sur ma population en vue de réaliser des graphiques sur la répartition des naissances. il s'agit d'un exercice pour se familiariser avec l'analyse de données et les démarches à suivre. Pour mon travail, cette question n'a pas beaucoup de pertinence, car je ne propose pas une analyse de répartiton des naissances pour tous les individus, si on restreignait pour voir par région cela aurait plus de sens.
+``` sparql
+SELECT DISTINCT ?item  ?itemLabel  ?gender ?year
+        WHERE {
+            {
+         
+          {?item wdt:P39 wd:Q18510612} #p39 position held et Q18510612 pour conseil national
+            UNION
+            {?item wdt:P17 wd:Q39} # p17 country et Q39 switzerland, cet UNION permet de restreindre les résultats uniquement à la Suisse
+              }
+          
+          ?item wdt:P31 wd:Q5;  # Any instance of a human.
+              wdt:P569 ?birthDate;
+                wdt:P21 ?gender. # cette condition est la plus intéressante car elle permet de faire le tri pour l'analyse
+        BIND(REPLACE(str(?birthDate), "(.*)([0-9]{4})(.*)", "$2") AS ?year)
+        FILTER(xsd:integer(?year) > 1950 )
+          
           SERVICE wikibase:label { bd:serviceParam wikibase:language "en" }
         } 
      ORDER BY ?year
