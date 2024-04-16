@@ -1,7 +1,7 @@
 # wikidata - propriétés
-cette page permet de lister les propriétés de ma population, la [liste complète sous forme CSV] est disponible sur l'onglet code
+cette page permet de lister les propriétés de ma population, la [liste complète sous forme CSV](https://github.com/Zenderl/conseil_federal/blob/main/propri%C3%A9t%C3%A9s_CN.csv) est disponible sur l'onglet code
 
-``` spaqrl
+```spaqrl
 SELECT ?p ?propLabel ?eff
 WHERE {
 {
