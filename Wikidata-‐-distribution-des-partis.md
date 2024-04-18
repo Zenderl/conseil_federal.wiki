@@ -31,25 +31,25 @@ cette formule du carnet permet de définir les colonnes pour le dataframe. cette
 ``` sparql
 def code_parti(p_uri):
     if p_uri == 'http://www.wikidata.org/entity/Q303745':
-        # PS
+        # Parti socialiste
         a = 'PS'
     elif g_uri =='http://www.wikidata.org/entity/Q385258':
-        # UDC
+        # Union démocratique du centre
         a = 'UDC'
     elif g_uri =='http://www.wikidata.org/entity/Q13850128':
-        # PRD
+        # Parti radical démocrate
         a = 'PRD'
     elif g_uri =='http://www.wikidata.org/entity/Q659461':
-        # PDC
+        # Parti démocrate chrétien
         a = 'PRD'
     elif g_uri =='http://www.wikidata.org/entity/Q659739':
         # Les Verts
         a = 'Verts'
     elif g_uri =='http://www.wikidata.org/entity/Q202638':
-        # PLR
+        # Parti libéral radical
         a = 'PLR'
     elif g_uri =='http://www.wikidata.org/entity/Q667785':
-        # PLS
+        # Parti libéral suisse
         a = 'PLS'
     elif g_uri =='http://www.wikidata.org/entity/Q550295':
         # alliance des indépendants
