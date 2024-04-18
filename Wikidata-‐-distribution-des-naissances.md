@@ -4,7 +4,7 @@ Le 1e exercice a effectuer demandait de faire une représentation et une distrib
 
 ## distribution des naissances par périodes de 10ans et selon le genre
 ![naissances_distribution_10ans_genre](https://github.com/Zenderl/conseil_federal/assets/147406985/d5f320a9-d346-49e7-9afa-631b7a1bc5d3)
-Ce graphique représente la distribution de la population par genre et période de 10ans. Au vu de la période couverte par ma population (1950 à nos jours), il a été décidé de faire directement des coupures par 10ans et non par décennies de 25ans. On peut voir que la répartition de genre à tendance à s'applanir dans la dernière tranche (1980-1990). Il faut tenir compte pour les premières tranches que les femmes n'ont pas encore le droit de vote et que ce tableau représente les années de naissance et non une représentation d'une législature.
+Ce graphique représente la distribution de la population par genre et période de 10ans. Au vu de la période couverte par ma population (1900 à nos jours). On peut voir que la répartition de genre à tendance à s'applanir dans la dernière tranche (1980-1990). Il faut tenir compte pour les premières tranches que les femmes n'ont pas encore le droit de vote et que ce tableau représente les années de naissance et non une représentation d'une législature.
 
 ### distribution naissance et genre
 cette requête permet de collecter les informations sur ma population en vue de réaliser des graphiques sur la répartition des naissances. Elle a servi de base au graphique ci-dessus
@@ -22,7 +22,7 @@ SELECT DISTINCT ?item  ?itemLabel  ?gender ?year
               wdt:P569 ?birthDate;
                 wdt:P21 ?gender. # cette condition est la plus intéressante car elle permet de faire le tri pour l'analyse
         BIND(REPLACE(str(?birthDate), "(.*)([0-9]{4})(.*)", "$2") AS ?year)
-        FILTER(xsd:integer(?year) > 1950 )
+        FILTER(xsd:integer(?year) > 1900 )
           
           SERVICE wikibase:label { bd:serviceParam wikibase:language "en" }
         } 
