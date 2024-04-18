@@ -53,7 +53,7 @@ def code_parti(p_uri):
         a = 'PLS'
     elif p_uri =='http://www.wikidata.org/entity/Q550295':
         # alliance des indépendants
-        a = 'IND'
+        a = 'ALL_IND'
     elif p_uri =='http://www.wikidata.org/entity/Q545900':
         # PVL
         a = 'PVL'
