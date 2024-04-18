@@ -26,7 +26,7 @@ SELECT DISTINCT ?item ?itemLabel ?parti ?partiLabel
 ```
 
 ### requêtes de travail
-cette formule du carnet permet de définir les colonnes pour le dataframe. cette version place dans autres tous les partis qui comprennent moins de 10 individus
+cette formule du carnet permet de définir les colonnes pour le dataframe. cette version place dans autres tous les partis qui comprennent moins de 10 individus, c'est celle qui a été utilisé pour le carnet
 
 ``` sparql
 def code_parti(p_uri):
@@ -72,5 +72,125 @@ def code_parti(p_uri):
     else:
         # genre autre
         a = 'A'
+    return a 
+```
+
+cette seconde version détaille tous les partis obtenus dans la population
+``` sparql
+def code_parti(p_uri):
+    if p_uri == 'http://www.wikidata.org/entity/Q303745':
+        # PS
+        a = 'PS'
+    elif g_uri =='http://www.wikidata.org/entity/Q385258':
+        # UDC
+        a = 'UDC'
+    elif g_uri =='http://www.wikidata.org/entity/Q13850128':
+        # PRD
+        a = 'PRD'
+    elif g_uri =='http://www.wikidata.org/entity/Q659461':
+        # PDC
+        a = 'PRD'
+    elif g_uri =='http://www.wikidata.org/entity/Q659739':
+        # Les Verts
+        a = 'Verts'
+    elif g_uri =='http://www.wikidata.org/entity/Q202638':
+        # PLR
+        a = 'PLR'
+    elif g_uri =='http://www.wikidata.org/entity/Q667785':
+        # PLS
+        a = 'PLS'
+    elif g_uri =='http://www.wikidata.org/entity/Q550295':
+        # alliance des indépendants
+        a = 'ALL_IND'
+    elif g_uri =='http://www.wikidata.org/entity/Q545900':
+        # PVL
+        a = 'PVL'
+    elif g_uri =='http://www.wikidata.org/entity/Q100934025':
+        # le centre
+        a = 'LC'
+    elif g_uri =='http://www.wikidata.org/entity/Q151768':
+        # parti bourgeois démocrate
+        a = 'PBD'
+    elif g_uri =='http://www.wikidata.org/entity/Q477228':
+        # parti des paysans et artisans indépendants
+        a = 'PAI'
+    elif g_uri =='http://www.wikidata.org/entity/Q667718':
+        # parti évangélique suisse
+        a = 'PEV'
+    elif g_uri =='http://www.wikidata.org/entity/Q661771':
+        # parti suisse du travail
+        a = 'PST'
+    elif g_uri =='http://www.wikidata.org/entity/Q660046':
+        # démocrates suisse ou action nationale
+        a = 'DS'
+    elif g_uri =='http://www.wikidata.org/entity/Q668101':
+        # ligue des Tessinois
+        a = 'lega'
+    elif g_uri =='http://www.wikidata.org/entity/Q2145393':
+        # mouvement républicain
+        a = 'MR'
+    elif g_uri =='http://www.wikidata.org/entity/Q667836':
+        # union démocratique fédérale
+        a = 'UDF'
+    elif g_uri =='http://www.wikidata.org/entity/Q681843':
+        # parti démocrate suisse
+        a = 'PDS'
+    elif g_uri =='http://www.wikidata.org/entity/Q667725':
+        # parti chrétien social
+        a = 'PDC'
+    elif g_uri =='http://www.wikidata.org/entity/Q663580':
+        # mouvement citoyens genevois
+        a = 'MCG'
+    elif g_uri =='http://www.wikidata.org/entity/Q362949':
+        # organisation progressistes de Suisse
+        a = 'POCH'
+    elif g_uri =='http://www.wikidata.org/entity/Q327591':
+        # indépendant
+        a = 'IND'
+    elif g_uri =='http://www.wikidata.org/entity/Q13124':
+        # parti libéral démocrate
+        a = 'FDP'
+    elif g_uri =='http://www.wikidata.org/entity/Q684909':
+        # collection fédérale Eidgenössische Sammlung
+        a = 'CF'
+    elif g_uri =='http://www.wikidata.org/entity/Q677491':
+        # mouvement socio-libéral
+        a = 'SLB'
+    elif g_uri =='http://www.wikidata.org/entity/Q672946':
+        # parti suisse de la liberté
+        a = 'PSL'
+    elif g_uri =='http://www.wikidata.org/entity/Q672926':
+        # front national
+        a = 'FN'
+    elif g_uri =='http://www.wikidata.org/entity/Q3366732':
+        # parti socialiste autonome
+        a = 'PSA'
+    elif g_uri =='http://www.wikidata.org/entity/Q3366188':
+        # parti chrétien-social indépendant
+        a = 'PCSI'
+    elif g_uri =='http://www.wikidata.org/entity/Q286683':
+        # solidaritéS
+        a = 'Sol'
+    elif g_uri =='http://www.wikidata.org/entity/Q255650':
+        # la Gauche alternative linke
+        a = 'AL'
+    elif g_uri =='http://www.wikidata.org/entity/Q20012603':
+        # ensemble à gauche
+        a = 'EaG'
+    elif g_uri =='http://www.wikidata.org/entity/Q13142801':
+        # Neue Front
+        a = 'NeF'
+    elif g_uri =='http://www.wikidata.org/entity/Q1254507':
+        # alliance verte et sociale bernoise, grünes bündnis
+        a = 'GB'
+    elif g_uri =='http://www.wikidata.org/entity/Q1186111':
+        # demokratisch-soziale partei
+        a = 'PDC'
+    elif g_uri =='http://www.wikidata.org/entity/Q1084149':
+        # parti chrétien-social d'obwald
+        a = 'PCS'
+    elif g_uri =='http://www.wikidata.org/entity/Q10594788':
+        # action nationale pour le peuple et la patrie
+        a = 'NA'
     return a 
 ```
