@@ -1,7 +1,7 @@
 # wikidata introduction
 
 ## présentation du projet et de la population
-Le semestre de printemps 24 propose de faire de l'analyse de données en se basant sur la même population que le semestre d'automne 23. Dans mon cas, la population est trop faible pour que cela fonctionne et je me suis rabattue sur les membres du Conseil national entre 1950 et 2019 (suivant les données disponibles). J'ai mis une limite à 1950, car depuis cette date je suis sure d'avoir assez d'informations et propriétés pour mes individus, par exemple l'appartenance à un parti politique n'est pas toujours représenté pour les individus antérieurs à cette date. Pour se faire, je me base sur wikidata, l'exercice devrait aussi se faire avec dbpedia mais je n'ai pas réussi à trouver des résultats pour ma population.
+Le semestre de printemps 24 propose de faire de l'analyse de données en se basant sur la même population que le semestre d'automne 23. Dans mon cas, la population est trop faible pour que cela fonctionne et je me suis rabattue sur les membres du Conseil national né.e.s entre 1900 et 2000 (suivant les données disponibles). J'ai mis une limite à 1900, car depuis cette date je suis sure d'avoir assez d'informations et propriétés pour mes individus, par exemple l'appartenance à un parti politique n'est pas toujours représenté pour les individus antérieurs à cette date. Pour se faire, je me base sur wikidata, l'exercice devrait aussi se faire avec dbpedia mais je n'ai pas réussi à trouver des résultats pour ma population.
 
 ### informations sur la population
 
