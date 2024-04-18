@@ -4,7 +4,7 @@ cette page permet de documenter le carnet jupyterlab sur la distribution des par
 ## variable qualitative - nom du parti
 le 1e test s'intéresse à la distribution de ma population suivant les différents partis. Pour ce faire, j'ai besoin d'aller chercher les propriétés relatives aux noms des partis sur wikidata (P102).
 
-``` spaqrl
+``` sparql
 SELECT DISTINCT ?item ?itemLabel ?parti ?partiLabel
         WHERE {
             { 
