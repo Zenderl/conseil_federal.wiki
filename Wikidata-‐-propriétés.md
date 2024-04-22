@@ -30,4 +30,6 @@ ORDER BY DESC(?eff)
 
 | P | propLabel | eff |
 |---|-----------|-----|
+[propriétés_CN.csv](https://github.com/Zenderl/conseil_federal/files/15064446/proprietes_CN.csv)
+
 compris comment réaliser un tableau, mais pas pour le remplir de manioère automatique
