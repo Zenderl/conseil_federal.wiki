@@ -5,6 +5,9 @@ Le semestre de printemps 24 propose de faire de l'analyse de données en se basa
 
 ### informations sur la population
 
+## création des bases de données
+pour faciliter le travail et éviter de complexifier les différents carnets d'analyses, j'ai choisi de créer un carnet qui servirait de pivot pour toutes les recherches en important à un seul endroit les différents éléments nécessaire. les différentes étapes de travail sont décrites dans [ce carnet](notebooks_jupyter/wikidata_exploration/import_wikidata.ipynb), il est amené à évoluer en fonction des analyses réalisées et du développement de la base de données du Conseil national
+
 ## propriétés de ma population
 est-ce qu'il est nécessaire pour les analyses de mettre le nom/prénom des individu ou est-ce que leur ID suffit ?
 dans le même genre, est-ce qu'il est pertinent de noter la date de naissance ou la langue ?
