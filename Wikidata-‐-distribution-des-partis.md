@@ -204,6 +204,9 @@ def code_parti(p_uri):
         a = 'NA'
     return a 
 ```
+#### regroupement des partis
+le tableau permet de voir la répartition par périodes, mais est rendu illisible au vu du nombre de parti. Je dois donc grouper les partis suivant des catégories plus globales, car 37 variables c'est trop. Je propose donc de délimiter les partis suivant une échelle de valeur allant de l'extrême gauche à l'extrême droite en laissant à chaque fois une valeur "autres" pour les partis difficilement classable (les indépendants par exemple)
+
 
 ## variable qualitative bivariée - distribution des genres selon les partis
 
