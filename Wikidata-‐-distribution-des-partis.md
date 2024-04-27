@@ -12,10 +12,20 @@ FROM wdt_partis as wdt_pa
 GROUP BY parti_uri , parti_code
 ORDER BY effectif DESC
 ```
+![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/effectif_par_parti.jpg)
 
 ## variable qualitative bivariée - distribution des genres selon les partis et distributions des partis suivant les époques
 
 Je commence par analyser les partis par périodes en proposant un regroupement par orientation (cf requête de travail). Cela me permet de proposer un tableau de contingence afin de voir les attractions ou répulsions dans ma population. Je réalise deux graphiques en interchangeant les valeurs sur les axes afin d'observer ma population à travers le prisme des périodes ou des partis.
+
+graphique selon les périodes : 
+![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/partis_par_p%C3%A9riodes.jpg)
+
+graphique selon les regroupements de partis : 
+![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/partis_par_p%C3%A9riodes_bis.jpg)
+
+tableau de contingence : 
+![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/partis_par_p%C3%A9riodes_%C3%A9carts_pond%C3%A9r%C3%A9s.jpg)
 
 La création du carnet wikidata_import permet de ne pas aller rechercher des données sur wikidata, mais j'ai à ce moment-là juste besoin de faire un join entre mes deux tables.
 
