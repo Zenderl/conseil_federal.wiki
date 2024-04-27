@@ -6,3 +6,6 @@ Le 1e exercice a effectuer demandait de faire une représentation et une distrib
 ![naissances_distribution_10ans_genre (1)](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/naissances_distribution_10ans_genre.jpg)
 
 Ce graphique représente la distribution de la population par genre et période de 10ans. Au vu de la période couverte par ma population (1900 à nos jours). On peut voir que la répartition de genre à tendance à s'applanir dans la dernière tranche (1980-1990). Il faut tenir compte pour les premières tranches que les femmes n'ont pas encore le droit de vote et que ce tableau représente les années de naissance et non une représentation d'une législature.
+
+## distribution des naissances selon les périodes prédéfinies et selon le genre 
+![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/naissances_distribution_p%C3%A9riodes_genre.jpg)
