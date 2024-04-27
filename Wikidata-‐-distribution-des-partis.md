@@ -206,6 +206,9 @@ def code_parti(p_uri):
 ```
 #### regroupement des partis
 le tableau permet de voir la répartition par périodes, mais est rendu illisible au vu du nombre de parti. Je dois donc grouper les partis suivant des catégories plus globales, car 37 variables c'est trop. Je propose donc de délimiter les partis suivant une échelle de valeur allant de l'extrême gauche à l'extrême droite en laissant à chaque fois une valeur "autres" pour les partis difficilement classable (les indépendants par exemple)
+![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/partis_par_g%C3%A9n%C3%A9ration.jpg)
+
+Je me base sur les informations de wikidata pour proposer le code de distribution, orientation_code
 
 
 ## variable qualitative bivariée - distribution des genres selon les partis
