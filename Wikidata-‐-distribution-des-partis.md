@@ -209,6 +209,15 @@ le tableau permet de voir la répartition par périodes, mais est rendu illisibl
 ![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/partis_par_g%C3%A9n%C3%A9ration.jpg)
 
 Je me base sur les informations de wikidata pour proposer le code de distribution, orientation_code
+- populisme > P
+- extrême droite > ED
+- droite libérale > DL 
+- droite conservatrice > DC
+- centre > C 
+- écologiste > E 
+- gauche > G
+- etrême gauche > EG
+- autres > A
 
 
 ## variable qualitative bivariée - distribution des genres selon les partis
