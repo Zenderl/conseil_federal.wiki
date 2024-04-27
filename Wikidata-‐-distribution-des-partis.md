@@ -25,7 +25,17 @@ SELECT DISTINCT ?item ?itemLabel ?parti ?partiLabel
      ORDER BY ?year
 ```
 
-### requêtes de travail
+## requêtes de travail 
+
+### distribution des périodes
+Ma population s'étend entre 1901 et 1996 pour les dates de naissances. Dans le cadre du carnet wdt_parti_name_exploration je propose une analyse temporelle des répartitions dans les partis politiques. Pour ce faire, j'ai établis différentes périodes, elles sont basées sur une distribution qualitatives et non sur une distribution ordonnées. 
+1901-1914 > début du XXe siècle, la première guerre mondiale faisant office de point de rupture
+1915-1929 > comprend la 1e guerre mondiale jusqu'au crash boursier de 1929
+1930-1945 > comprend la crise économique des annnées 30' ainsi que la montée du faschisme jusqu'à la fin de la seconde guerre mondiale. J'ai souhaité lié ces deux éléments pour d'une part éviter de fragmenter trop mes périodes et d'autres parts car il me semblait y avoir une cohérence comme la montée du faschisme débute justement dans les années 30'
+1946-1975 > comprend la période des trentes glorieuses, le choc pétrolier et la crise économique majeure qui s'en est suivie font office de point de rupture
+1976-1996 > comprend la période post-trente glorieuses
+
+### code_parti
 cette formule du carnet permet de définir les colonnes pour le dataframe. cette version place dans autres tous les partis qui comprennent moins de 10 individus, c'est celle qui a été utilisé pour le carnet
 
 ``` sparql
