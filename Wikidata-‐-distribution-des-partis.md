@@ -1,5 +1,5 @@
 # Wikidata - distribution des partis
-cette page permet de documenter le carnet jupyterlab sur la distribution des partis dans ma population. l'idée est de réaliser une variable qualitative univariée en premier lieu, puis bivariée en prenant en compte la région linguistique ou le genre. 
+cette page permet de documenter le carnet jupyterlab sur la [distribution des partis](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/wdt_parti_name_exploration.ipynb) dans ma population. l'idée est de réaliser une variable qualitative univariée en premier lieu, puis bivariée en prenant en compte la région linguistique ou le genre. 
 
 ## variable qualitative univariée - nom du parti
 le 1e test s'intéresse à la distribution de ma population suivant les différents partis. Pour ce faire, j'ai besoin d'aller chercher les propriétés relatives aux noms des partis sur ma base de données. Cette requête permet de récupérer des données pour les noms des partis et les dates de naissances. Je me base sur le carnet import_wikidata qui me sert de point de pivot pour toutes mes tables et données sur ma population.
