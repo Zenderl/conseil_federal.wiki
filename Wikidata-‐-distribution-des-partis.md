@@ -16,6 +16,7 @@ ORDER BY effectif DESC
 
 ## variable qualitative bivariée - distribution des genres selon les partis et distributions des partis suivant les époques
 
+### regroupement par partis et par période
 Je commence par analyser les partis par périodes en proposant un regroupement par orientation (cf requête de travail). Cela me permet de proposer un tableau de contingence afin de voir les attractions ou répulsions dans ma population. Je réalise deux graphiques en interchangeant les valeurs sur les axes afin d'observer ma population à travers le prisme des périodes ou des partis.
 
 graphique selon les périodes : 
@@ -29,6 +30,14 @@ tableau de contingence :
 
 La création du carnet wikidata_import permet de ne pas aller rechercher des données sur wikidata, mais j'ai à ce moment-là juste besoin de faire un join entre mes deux tables.
 
+### regroupement par genre et par orientation politique
+Dans cette seconde partie, je m'intéresse à la répartition du genre suivant les partis politiques. Je ne prends pas en compte la période, car il y a un biais avec le droit de vote des femmes qui n'arrive qu'en 1971. Je préfère m'intéresser à la répartition des genres selon les orientations politiques
+
+genre par orientation politique : 
+![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/genre_par_parti.jpg)
+
+tableau des écarts pondérés : 
+![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/partis_par_genre_%C3%A9carts_pond.jpg)
 
 ## requêtes de travail 
 
