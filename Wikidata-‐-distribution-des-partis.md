@@ -2,52 +2,22 @@
 cette page permet de documenter le carnet jupyterlab sur la distribution des partis dans ma population. l'idée est de réaliser une variable qualitative univariée en premier lieu, puis bivariée en prenant en compte la région linguistique ou le genre. 
 
 ## variable qualitative univariée - nom du parti
-le 1e test s'intéresse à la distribution de ma population suivant les différents partis. Pour ce faire, j'ai besoin d'aller chercher les propriétés relatives aux noms des partis sur wikidata (P102). Cette requête permet de récupérer des données pour les noms des partis et les dates de naissances.
+le 1e test s'intéresse à la distribution de ma population suivant les différents partis. Pour ce faire, j'ai besoin d'aller chercher les propriétés relatives aux noms des partis sur ma base de données. Cette requête permet de récupérer des données pour les noms des partis et les dates de naissances. Je me base sur le carnet import_wikidata qui me sert de point de pivot pour toutes mes tables et données sur ma population.
 
-``` sparql
-SELECT DISTINCT ?item ?itemLabel ?parti ?partiLabel
-        WHERE {
-            { 
-          {?item wdt:P39 wd:Q18510612} #p39 position held et Q18510612 pour conseil national
-            UNION
-            {?item wdt:P17 wd:Q39} # p17 country et Q39 switzerland, cet UNION permet de restreindre les résultats uniquement à la Suisse
-              }
-          
-?item wdt:P31 wd:Q5;  # Any instance of a human.
-     wdt:P569 ?birthDate;
-     wdt:P102 ?parti.
-          
-        BIND(REPLACE(str(?birthDate), "(.*)([0-9]{4})(.*)", "$2") AS ?year)
-        FILTER(xsd:integer(?year) > 1900 )
-          
-          SERVICE wikibase:label { bd:serviceParam wikibase:language "en" }
-        } 
-     ORDER BY ?year
+``` sql
+SELECT parti_uri, parti_code, COUNT(*) as effectif
+FROM wdt_partis as wdt_pa
+    join wdt_personnes as wdt_pe
+    on (wdt_pa.id = wdt_pe.fk_parti_id)
+GROUP BY parti_uri , parti_code
+ORDER BY effectif DESC
 ```
 
 ## variable qualitative bivariée - distribution des genres selon les partis et distributions des partis suivant les époques
 
-``` sparql
-SELECT DISTINCT ?item ?itemLabel ?parti ?partiLabel ?gender ?genderLabel ?birthDate
-        WHERE {
-            { 
-          {?item wdt:P39 wd:Q18510612} #p39 position held et Q18510612 pour conseil national
-            UNION
-            {?item wdt:P17 wd:Q39} # p17 country et Q39 switzerland, cet UNION permet de restreindre les résultats uniquement à la Suisse
-              }
-          
-?item wdt:P31 wd:Q5;  # Any instance of a human.
-     wdt:P569 ?birthDate;
-     wdt:P102 ?parti;
-     wdt:P21 ?gender.
-          
-        BIND(REPLACE(str(?birthDate), "(.*)([0-9]{4})(.*)", "$2") AS ?year)
-        FILTER(xsd:integer(?year) > 1900 )
-          
-          SERVICE wikibase:label { bd:serviceParam wikibase:language "en" }
-        } 
-     ORDER BY ?year
-```
+Je commence par analyser les partis par périodes en proposant un regroupement par orientation (cf requête de travail). Cela me permet de proposer un tableau de contingence afin de voir les attractions ou répulsions dans ma population. Je réalise deux graphiques en interchangeant les valeurs sur les axes afin d'observer ma population à travers le prisme des périodes ou des partis.
+
+La création du carnet wikidata_import permet de ne pas aller rechercher des données sur wikidata, mais j'ai à ce moment-là juste besoin de faire un join entre mes deux tables.
 
 
 ## requêtes de travail 
@@ -230,8 +200,7 @@ def code_parti(p_uri):
     return a 
 ```
 ### regroupement des partis
-le tableau permet de voir la répartition par périodes, mais est rendu illisible au vu du nombre de parti. Je dois donc grouper les partis suivant des catégories plus globales, car 37 variables c'est trop. Je propose donc de délimiter les partis suivant une échelle de valeur allant de l'extrême gauche à l'extrême droite en laissant à chaque fois une valeur "autres" pour les partis difficilement classable (les indépendants par exemple)
-![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/partis_par_g%C3%A9n%C3%A9ration.jpg)
+si on ne fait pas de regroupement des parti, la répartition par périodes est rendu illisible au vu du nombre de parti. Je dois donc grouper les partis suivant des catégories plus globales, car 37 variables c'est trop. Je propose donc de délimiter les partis suivant une échelle de valeur allant de l'extrême gauche au populisme en laissant à chaque fois une valeur "indépendants" pour les partis difficilement classable (les indépendants par exemple)
 
 Je me base sur les informations de wikidata pour proposer le code de distribution, orientation_code. Même en se basant sur les informations wikidata, il y a une distance à prendre par rapport aux résultats surtout car l'évolution des partis suivant les périodes est assez différentes.
 
