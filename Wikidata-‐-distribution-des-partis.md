@@ -222,7 +222,7 @@ def code_parti(p_uri):
     return a 
 ```
 ### regroupement des partis
-si on ne fait pas de regroupement des parti, la répartition par périodes est rendu illisible au vu du nombre de parti. Je dois donc grouper les partis suivant des catégories plus globales, car 37 variables c'est trop. Je propose donc de délimiter les partis suivant une échelle de valeur allant de l'extrême gauche au populisme en laissant à chaque fois une valeur "indépendants" pour les partis difficilement classable (les indépendants par exemple)
+si on ne fait pas de regroupement des parti, la répartition par périodes est rendu illisible au vu du nombre de parti. Je dois donc grouper les partis suivant des catégories plus globales, car 37 variables c'est trop. Je propose donc de délimiter les partis suivant une variable quantitatives nominales allant de l'extrême gauche à l'extrême droite en laissant à chaque fois une valeur "indépendants" pour les partis difficilement classable (les indépendants par exemple)
 
 Je me base sur les informations de wikidata pour proposer le code de distribution, orientation_code. Même en se basant sur les informations wikidata, il y a une distance à prendre par rapport aux résultats surtout car l'évolution des partis suivant les périodes est assez différentes.
 
@@ -272,10 +272,10 @@ def orientation_code(o_uri):
         a = 'extreme_gauche'
     elif o_uri =='http://www.wikidata.org/entity/Q660046':
         # démocrates suisse ou action nationale
-        a = 'populisme'
+        a = 'extreme_droite'
     elif o_uri =='http://www.wikidata.org/entity/Q668101':
         # ligue des Tessinois
-        a = 'populisme'
+        a = 'extreme_droite'
     elif o_uri =='http://www.wikidata.org/entity/Q2145393':
         # mouvement républicain
         a = 'droite_conservatrice'
@@ -284,13 +284,13 @@ def orientation_code(o_uri):
         a = 'droite_conservatrice'
     elif o_uri =='http://www.wikidata.org/entity/Q681843':
         # parti démocrate suisse
-        a = 'populisme'
+        a = 'extreme_droite'
     elif o_uri =='http://www.wikidata.org/entity/Q667725':
         # parti chrétien social
         a = 'centre'
     elif o_uri =='http://www.wikidata.org/entity/Q663580':
         # mouvement citoyens genevois
-        a = 'populisme'
+        a = 'extreme_droite'
     elif o_uri =='http://www.wikidata.org/entity/Q362949':
         # organisation progressistes de Suisse
         a = 'extreme_gauche'
@@ -302,7 +302,7 @@ def orientation_code(o_uri):
         a = 'droite_liberale'
     elif o_uri =='http://www.wikidata.org/entity/Q684909':
         # collection fédérale Eidgenössische Sammlung
-        a = 'populisme'
+        a = 'extreme_droite'
     elif o_uri =='http://www.wikidata.org/entity/Q677491':
         # mouvement socio-libéral
         a = 'droite_conservatrice'
@@ -311,7 +311,7 @@ def orientation_code(o_uri):
         a = 'extreme_droite'
     elif o_uri =='http://www.wikidata.org/entity/Q672926':
         # front national
-        a = 'populisme'
+        a = 'extreme_droite'
     elif o_uri =='http://www.wikidata.org/entity/Q3366732':
         # parti socialiste autonome
         a = 'gauche'
@@ -329,7 +329,7 @@ def orientation_code(o_uri):
         a = 'extreme_gauche'
     elif o_uri =='http://www.wikidata.org/entity/Q13142801':
         # Neue Front
-        a = 'populisme'
+        a = 'extreme_droite'
     elif o_uri =='http://www.wikidata.org/entity/Q1254507':
         # alliance verte et sociale bernoise, grünes bündnis
         a = 'ecologiste'
@@ -341,7 +341,7 @@ def orientation_code(o_uri):
         a = 'droite_conservatrice'
     elif o_uri =='http://www.wikidata.org/entity/Q10594788':
         # action nationale pour le peuple et la patrie
-        a = 'populisme'
+        a = 'extreme_droite'
     else :
         # orientation autre
         a = 'A'
