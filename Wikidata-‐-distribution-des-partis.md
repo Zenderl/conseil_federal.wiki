@@ -26,6 +26,9 @@ graphique selon les regroupements de partis :
 ![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/partis_par_p%C3%A9riodes_bis.jpg)
 
 tableau de contingence : 
+_manque le graphe_
+
+résidus pondérés :
 ![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/partis_par_p%C3%A9riodes_%C3%A9carts_pond%C3%A9r%C3%A9s.jpg)
 
 La création du carnet wikidata_import permet de ne pas aller rechercher des données sur wikidata, mais j'ai à ce moment-là juste besoin de faire un join entre mes deux tables.
