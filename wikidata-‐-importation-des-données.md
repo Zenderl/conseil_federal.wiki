@@ -29,7 +29,6 @@ SELECT DISTINCT ?item  ?itemLabel  ?gender ?birthYear ?partiUri
 ```
 
 code lieu de naissance 
-```sparql
 def code_lieu(lieu_naissance_uri):
     if lieu_naissance_uri == 'http://www.wikidata.org/entity/Q72':
         # zurich
@@ -260,9 +259,6 @@ def code_lieu(lieu_naissance_uri):
         # glaris
         a = 'V'
     elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q63912':
-        # glaris
-        a = 'V'
-    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q63912':
         # Wald
         a = 'C'
     elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q64533':
@@ -324,6 +320,660 @@ def code_lieu(lieu_naissance_uri):
         a = 'C'
     elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q68347':
         # disentis
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q69635':
+        # wassen
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q659932':
+        # luchsingen
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q11935':
+        # locarno
+        a = 'V'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q68308':
+        # bulle
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q65775':
+        # mosnang
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q662294':
+        # hauteville
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q69011':
+        # muri
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q69673':
+        # faido
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q64719':
+        # laufelfingen
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q65924':
+        # kappelen
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q67450':
+        # Busswil bei Melchnau
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q65649':
+        # courtelary
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q67048':
+        # grabs
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q15815120':
+        # hennens
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q68230':
+        # meyrin
+        a = 'V'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q52300':
+        # bussigny
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q65309':
+        # menziken
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q66390':
+        # st-imier
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q818824':
+        # maroua
+        a = 'E'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q661454':
+        # linthal
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q69665':
+        # fluelen
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q68429':
+        # Bossonnens
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q65158':
+        # stetten
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q69595':
+        # rheineck
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q66781':
+        # gaiserwald
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q66996':
+        # oberhof
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q64957':
+        # jonen
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q64961':
+        # felsberg
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q65381':
+        # baldingen
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q64191':
+        # walenstadt
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q64077':
+        # wil
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q14628':
+        # zell
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q14587':
+        # dagmersellen
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q65981':
+        # Krauchthal
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q589968':
+        # wengen
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q63986':
+        # zofingen
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q64147':
+        # visp/viège
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q69765':
+        # muri bei bern
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q68286':
+        # horgen
+        a = 'V'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q70432':
+        # hauterive
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q66788':
+        # wartau
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q65455':
+        # balsthal
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q64990':
+        # Oberentfelden
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q67157':
+        # moutier
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q69774':
+        # stafa
+        a = 'V'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q70517':
+        # st-aubin sauges
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q64269':
+        # untersiggenthal
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q68899':
+        # liddes
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q64433':
+        # Rottenschwil
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q67666':
+        # saignelégier
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q64250':
+        # wiliberg
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q14274':
+        # aarau
+        a = 'V'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q68250':
+        # rorschach
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q7138':
+        # triengen
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q15819953':
+        # illhart
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q3572':
+        # tunis
+        a = 'E'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q64032':
+        # uster
+        a = 'V'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q239':
+        # bruxelles
+        a = 'E'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q70078':
+        # peseux
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q66060':
+        # Hauenstein-Ifenthal
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q69445':
+        # vufflens le chateau
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q15582':
+        # brig
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q69007':
+        # chur
+        a = 'V'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q7149':
+        # neudorf
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q63970':
+        # herisau
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q63896':
+        # delemont
+        a = 'V'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q66228':
+        # quarten
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q65684':
+        # sagogn
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q52694':
+        # champvent
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q1380511':
+        # glosersville
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q52697':
+        # Chapelle-sur-Moudon
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q67058':
+        # Uetikon am See
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q15789302':
+        # bonau
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q64457':
+        # birmenstorf
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q69654':
+        # Feusisberg
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q68978':
+        # thun
+        a = 'V'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q66718':
+        # leuggern
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q68220':
+        # oftringen
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q66087':
+        # häggenschil
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q65093':
+        # schluein
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q65577':
+        # roggwil
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q69507':
+        # boudry
+        a = 'V'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q5465':
+        # cap town
+        a = 'E'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q69309':
+        # la rippe
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q69995':
+        # sorengo
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q67670':
+        # lumino
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q68445':
+        # bure
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q668912':
+        # chabrey
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q64113':
+        # aarberg
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q70675':
+        # pompaples
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q43195':
+        # aigle
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q67798':
+        # plaffein
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q69558':
+        # savièse
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q69961':
+        # muralto
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q69729':
+        # Rapperswil-Jona
+        a = 'V'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q67743':
+        # novazzano
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q69572':
+        # saxon
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q65200':
+        # Hofstetten bei Brienz
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q66702':
+        # zwingen
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q7123':
+        # sursee
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q7102':
+        # hochdorf
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q64213':
+        # ilanz
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q7145':
+        # pfeffikon
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q60':
+        # new-york
+        a = 'E'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q68965':
+        # solothurn
+        a = 'V'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q64093':
+        # locle
+        a = 'V'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q68956':
+        # martigny
+        a = 'V'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q66218':
+        # kandersteg
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q69790':
+        # cadenazzo
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q67318':
+        # berg
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q69079':
+        # scuol
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q65508':
+        # balgach
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q67993':
+        # bonfol
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q689575':
+        # gampel
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q67238':
+        # lauperswil
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q68220':
+        # oftringen
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q64108':
+        # engelberg
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q63905':
+        # kreuzlingen
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q70141':
+        # balerna
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q68297':
+        # sierre
+        a = 'V'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q65880':
+        # belfaux
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q7133':
+        # grosswangen
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q2152101':
+        # riedt
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q70202':
+        # moudon
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q69726':
+        # langenthal
+        a = 'V'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q64920':
+        # breil
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q2444039':
+        # torgon
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q68471':
+        # binn
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q689668':
+        # salins
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q66300':
+        # langnau im emmental
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q68281':
+        # altstätten
+        a = 'V'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q65506':
+        # flawil
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q65009':
+        # niedergösgen
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q64682':
+        # pratval
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q69448':
+        # le paquier
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q69436':
+        # leukerbad
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q69401':
+        # morges
+        a = 'V'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q9093':
+        # bülach
+        a = 'V'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q65781':
+        # berg im irchel
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q11737':
+        # rüti bei büren
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q64873':
+        # illnau-effretikon
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q69777':
+        # gossau
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q68063':
+        # saint-prex
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q70501':
+        # Valeyres-sous-Rances
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q67215':
+        # messen
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q68290':
+        # Affoltern am Albis
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q65921':
+        # Grossaffoltern
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q1781':
+        # budapest
+        a = 'E'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q15241660':
+        # rheinklingen
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q64630':
+        # waldrirch
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q14592':
+        # ettiswil
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q69517':
+        # chatelet-saint-denis
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q63939':
+        # baden
+        a = 'V'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q64687':
+        # titterten
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q660142':
+        # hofen
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q793951':
+        # azmoos
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q69256':
+        # wilderswil
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q65957':
+        # diemtigen
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q65658':
+        # unterägeri
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q52743':
+        # le chenit
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q64027':
+        # nyon
+        a = 'V'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q7151':
+        # sempach
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q66246':
+        # vilters-wangs
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q68305':
+        # wetzikon
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q69296':
+        # alpnach
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q52699':
+        # chateau d'oex
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q546':
+        # trieste
+        a = 'E'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q14557':
+        # romoos
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q70169':
+        # lalden
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q68120':
+        # frauenfeld
+        a = 'V'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q65455':
+        # balsthal
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q48320':
+        # kobe
+        a = 'E'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q220':
+        # rome
+        a = 'E'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q66069':
+        # muotathal
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q65446':
+        # schanïs
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q64171':
+        # uzwil
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q67499':
+        # Herzogenbuchsee
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q69235':
+        # cham
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q869624':
+        # mogelsberg
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q65492':
+        # wattenwil
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q68167':
+        # sumiswald
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q64482':
+        # rothrist
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q65732':
+        # Sigriswil
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q66705':
+        # bassecourt
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q65102':
+        # donat
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q64752':
+        # aristau
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q68286':
+        # horgen
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q69671':
+        # gordola
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q65071':
+        # Mümliswil-Ramiswil 
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q22690':
+        # Metz
+        a = 'E'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q66949':
+        # alterswil
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q69738':
+        # pully
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q69678':
+        # belp
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q68950':
+        # einsieden
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q68460':
+        # stalden
+        a = 'C'
+    elif lieu_naissance_uri =='http://http://www.wikidata.org/entity/Q69619':
+        # huttwil
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q7135':
+        # oberkirch
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q406':
+        # istanbul
+        a = 'E'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q66868':
+        # Eggersriet
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q67644':
+        # rüderswil
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q66635':
+        # Schattdorf
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q63964':
+        # sarnen
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q14559':
+        # Schüpfheim
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q64087':
+        # baar
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q67097':
+        # unterseen
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q68136':
+        # sion
+        a = 'V'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q68311':
+        # burgdorf
+        a = 'V'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q37149':
+        # gstaad
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q7124':
+        # RUSWIL
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q14571':
+        # kriens
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q14577':
+        # Udligenswil
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q52298':
+        # bursins
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q4225':
+        # emmen
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q8717':
+        # seville
+        a = 'E'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q70385':
+        # auvergnier
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q67217':
+        # lüsslingen
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q68191':
+        # bardonnex
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q68191':
+        # bardonnex
         a = 'C'
     else :
         return 'ALL'
