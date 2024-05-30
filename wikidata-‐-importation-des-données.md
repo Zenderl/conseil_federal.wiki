@@ -29,7 +29,7 @@ SELECT DISTINCT ?item  ?itemLabel  ?gender ?birthYear ?partiUri
 ```
 
 code lieu de naissance 
-```
+``` sparql
 def code_lieu(lieu_naissance_uri):
     if lieu_naissance_uri == 'http://www.wikidata.org/entity/Q72':
         # zurich
