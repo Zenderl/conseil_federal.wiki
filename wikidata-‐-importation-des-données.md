@@ -1132,6 +1132,57 @@ def code_lieu(lieu_naissance_uri):
     elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q10341':
         # jegenstorf
         a = 'C'
+ elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q64840':
+        # gachnang
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q67272':
+        # wald
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q7136':
+        # mauensee
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q64178':
+        # maienfeld
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q65120':
+        # häfelfingen
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q68972':
+        # liestal
+        a = 'V'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q14555':
+        # hasle
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q65286':
+        # hägglingen
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q69718':
+        # wädenswil
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q31803316':
+        # Staad SG	
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q66066':
+        # wolfwil
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q64912':
+        # roveredo
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q340':
+        # montreal
+        a = 'E'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q69619':
+        # huttwil
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q15730054':
+        # glaris
+        a = 'V'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q68972':
+        # liestal
+        a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q29015165':
+        # ilanz
+        a = 'C'
     else :
         return 'ALL'
     return a  
