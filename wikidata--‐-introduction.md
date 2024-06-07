@@ -1,5 +1,6 @@
 # wikidata introduction
-![conseil_national_diagram](https://github.com/Zenderl/conseil_federal/assets/147406985/60abe7a1-2c56-47ca-9545-720432260eca)
+
+![conseil_national_diagram](https://github.com/Zenderl/conseil_federal/assets/147406985/6705954e-9d74-47cc-8362-2ec9e4a50c5e)
 
 
 ## présentation du projet et de la population
