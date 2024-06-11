@@ -43,7 +43,7 @@ tableau des écarts pondérés :
 
 
 # distribution des partis selon le genre/périodes et les orientations politique
-ce [carnet](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/wdt_partis_genre_p%C3%A9riodes_combin%C3%A9s.ipynb) permet d'aller plus loin en mettant en regard la distribution selon les genres ET les  périodes face à l'orientation politique, avec notamment des plans factoriels.
+ce [carnet](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/wdt_partis_genre_p%C3%A9riodes_plan_factoriel.ipynb) permet d'aller plus loin en mettant en regard la distribution selon les genres ET les  périodes face à l'orientation politique, avec notamment des plans factoriels.
 
 Diagramme des résidus pondérés:
 ![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/genre_periode_parti_resid_ponderes.jpg)
