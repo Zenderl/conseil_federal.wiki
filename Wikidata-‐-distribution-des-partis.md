@@ -21,10 +21,10 @@ ORDER BY effectif DESC
 ### regroupement par partis et par période
 Je commence par analyser les partis par périodes en proposant un regroupement par orientation (cf requête de travail). Cela me permet de proposer un tableau de contingence afin de voir les attractions ou répulsions dans ma population. Je réalise deux graphiques en interchangeant les valeurs sur les axes afin d'observer ma population à travers le prisme des périodes ou des partis.
 
-graphique représentant les partis selon les périodes : 
+graphique représentant les périodes selon les partis: 
 ![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/partis_par_p%C3%A9riodes.jpg)
 
-graphique représentant les périodes selon les partis : 
+graphique représentant les partis selon les périodes : 
 ![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/partis_par_p%C3%A9riodes_bis.jpg)
 
 résidus pondérés :
