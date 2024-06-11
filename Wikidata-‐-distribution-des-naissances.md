@@ -9,3 +9,22 @@ Ce graphique représente la distribution de la population par genre et période 
 
 ## distribution des naissances selon les périodes prédéfinies et selon le genre 
 ![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/naissances_distribution_p%C3%A9riodes_genre.jpg)
+
+## requêtes pour aller chercher les données dans mes tables
+
+voici ci-dessous la requête de base que j'ai utilisé pour récupérer pour mes individus leur année de naissance ainsi que leur genre
+``` sparql
+SELECT wp.id, wp.personne_uri, wp.nom_prenom as nom_prenom, wg.genre_uri,
+ max(wp.annee_naissance) AS annee_naissance,
+   max(wg.genre_code) AS genre
+FROM 
+    wdt_personnes wp
+JOIN 
+    wdt_genre wg ON wp.fk_genre_id = wg.id
+
+GROUP BY 
+    wp.id, 
+    wp.personne_uri, 
+    wp.nom_prenom, 
+    wg.genre_uri;
+```
