@@ -21,14 +21,11 @@ ORDER BY effectif DESC
 ### regroupement par partis et par période
 Je commence par analyser les partis par périodes en proposant un regroupement par orientation (cf requête de travail). Cela me permet de proposer un tableau de contingence afin de voir les attractions ou répulsions dans ma population. Je réalise deux graphiques en interchangeant les valeurs sur les axes afin d'observer ma population à travers le prisme des périodes ou des partis.
 
-graphique selon les périodes : 
+graphique représentant les partis selon les périodes : 
 ![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/partis_par_p%C3%A9riodes.jpg)
 
-graphique selon les regroupements de partis : 
+graphique représentant les périodes selon les partis : 
 ![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/partis_par_p%C3%A9riodes_bis.jpg)
-
-tableau de contingence : 
-_manque le graphe_
 
 résidus pondérés :
 ![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/partis_par_p%C3%A9riodes_%C3%A9carts_pond%C3%A9r%C3%A9s.jpg)
@@ -43,6 +40,18 @@ genre par orientation politique :
 
 tableau des écarts pondérés : 
 ![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/partis_par_genre_%C3%A9carts_pond%C3%A9r%C3%A9s.jpg)
+
+
+# distribution des partis selon le genre/périodes et les orientations politique
+ce [carnet](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/wdt_partis_genre_p%C3%A9riodes_combin%C3%A9s.ipynb) permet d'aller plus loin en mettant en regard la distribution selon les genres ET les  périodes face à l'orientation politique, avec notamment des plans factoriels.
+
+Diagramme des résidus pondérés:
+![]
+(https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/genre_periode_parti_resid_ponderes.jpg)
+
+Plan factoriel
+![]
+(https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/genre_p%C3%A9riode_parti_factor_map.png)
 
 ## requêtes de travail 
 
