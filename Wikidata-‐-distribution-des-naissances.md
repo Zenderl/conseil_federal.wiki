@@ -13,7 +13,7 @@ Ce graphique représente la distribution de la population par genre et période 
 ## requêtes pour aller chercher les données dans mes tables
 
 voici ci-dessous la requête de base que j'ai utilisé pour récupérer pour mes individus leur année de naissance ainsi que leur genre
-``` sparql
+```sparql
 SELECT wp.id, wp.personne_uri, wp.nom_prenom as nom_prenom, wg.genre_uri,
  max(wp.annee_naissance) AS annee_naissance,
    max(wg.genre_code) AS genre
