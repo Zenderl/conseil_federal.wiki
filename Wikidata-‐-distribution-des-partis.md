@@ -1,18 +1,20 @@
 # Wikidata - distribution des partis
-cette page permet de documenter le carnet jupyterlab sur la [distribution des partis](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/wdt_parti_name_exploration.ipynb) dans ma population. l'idée est de réaliser une variable qualitative univariée en premier lieu, puis bivariée en prenant en compte du genre. 
+cette page permet de documenter le carnet jupyterlab sur la [distribution des partis](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/wdt_partis_genre_p%C3%A9riodes.ipynb) dans ma population. l'idée est de réaliser une variable qualitative univariée en premier lieu, puis bivariée en prenant en compte du genre. 
 
 ## variable qualitative univariée - nom du parti
 le 1e test s'intéresse à la distribution de ma population suivant les différents partis. Pour ce faire, j'ai besoin d'aller chercher les propriétés relatives aux noms des partis sur ma base de données. Cette requête permet de récupérer des données pour les noms des partis et les dates de naissances. Je me base sur le carnet import_wikidata qui me sert de point de pivot pour toutes mes tables et données sur ma population.
 
 ``` sql
-SELECT parti_uri, parti_code, COUNT(*) as effectif
-FROM wdt_partis as wdt_pa
-    join wdt_personnes as wdt_pe
-    on (wdt_pa.id = wdt_pe.fk_parti_id)
+   SELECT parti_uri, parti_code, COUNT(*) as effectif
+FROM 
+    wdt_personnes wp
+JOIN 
+    wdt_personnes_partis wpp   ON wp.id = wpp.fk_personne_id
+JOIN 
+    wdt_partis wp2  ON wp2.id = wpp.fk_parti_id
 GROUP BY parti_uri , parti_code
 ORDER BY effectif DESC
 ```
-![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/effectif_par_parti.jpg)
 
 ## variable qualitative bivariée - distribution des genres selon les partis et distributions des partis suivant les époques
 
@@ -40,9 +42,50 @@ genre par orientation politique :
 ![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/genre_par_parti.jpg)
 
 tableau des écarts pondérés : 
-![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/partis_par_genre_%C3%A9carts_pond.jpg)
+![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/partis_par_genre_%C3%A9carts_pond%C3%A9r%C3%A9s.jpg)
 
 ## requêtes de travail 
+
+### regroupement par partis et périodes
+```sparql
+SELECT 
+    wpp.fk_parti_id,
+    wp.nom_prenom AS nom_prenom,
+    wp2.parti_code AS parti_code,
+    wg.genre_code AS genre_code,
+    wp2.parti_uri AS parti_uri,
+    wp.annee_naissance AS annee_naissance
+FROM 
+    wdt_personnes wp
+JOIN 
+    wdt_personnes_partis wpp ON wp.id = wpp.fk_personne_id
+JOIN 
+    wdt_partis wp2 ON wp2.id = wpp.fk_parti_id
+JOIN 
+    wdt_genre wg ON wp.fk_genre_id = wg.id
+ORDER BY 
+    wp.annee_naissance;
+```
+### regroupement par genre et par orientation politique
+```sparql
+SELECT 
+    wpp.fk_parti_id,
+    wp.nom_prenom AS nom_prenom,
+    wp2.parti_code AS parti_code,
+    wg.genre_code AS genre_code,
+    wp2.parti_uri AS parti_uri,
+    wp.annee_naissance AS annee_naissance
+FROM 
+    wdt_personnes wp
+JOIN 
+    wdt_personnes_partis wpp ON wp.id = wpp.fk_personne_id
+JOIN 
+    wdt_partis wp2 ON wp2.id = wpp.fk_parti_id
+JOIN 
+    wdt_genre wg ON wp.fk_genre_id = wg.id
+ORDER BY 
+    wp.annee_naissance;
+```
 
 ### distribution des périodes
 Ma population s'étend entre 1901 et 1996 pour les dates de naissances. Dans le cadre du carnet wdt_parti_name_exploration je propose une analyse temporelle des répartitions dans les partis politiques. Pour ce faire, j'ai établis différentes périodes, elles sont basées sur une distribution qualitatives et non sur une distribution ordonnées. 
@@ -53,56 +96,8 @@ Ma population s'étend entre 1901 et 1996 pour les dates de naissances. Dans le 
 - 1976-1996 > comprend la période post-trente glorieuses
 
 ### code_parti
-cette formule du carnet permet de définir les colonnes pour le dataframe. cette version place dans autres tous les partis qui comprennent moins de 10 individus, c'est celle qui a été utilisé pour le carnet
+cette formule du carnet  détaille tous les partis obtenus dans la population et permet de définir les colonnes pour le dataframe.
 
-``` sparql
-def code_parti(p_uri):
-    if p_uri == 'http://www.wikidata.org/entity/Q303745':
-        # Parti socialiste
-        a = 'PS'
-    elif p_uri =='http://www.wikidata.org/entity/Q385258':
-        # Union démocratique du centre
-        a = 'UDC'
-    elif p_uri =='http://www.wikidata.org/entity/Q13850128':
-        # Parti radical démocrate
-        a = 'PRD'
-    elif p_uri =='http://www.wikidata.org/entity/Q659461':
-        # Parti démocrate chrétien
-        a = 'PRD'
-    elif p_uri =='http://www.wikidata.org/entity/Q659739':
-        # Les Verts
-        a = 'Verts'
-    elif p_uri =='http://www.wikidata.org/entity/Q202638':
-        # Parti libéral radical
-        a = 'PLR'
-    elif p_uri =='http://www.wikidata.org/entity/Q667785':
-        # Parti libéral suisse
-        a = 'PLS'
-    elif p_uri =='http://www.wikidata.org/entity/Q550295':
-        # alliance des indépendants
-        a = 'ALL_IND'
-    elif p_uri =='http://www.wikidata.org/entity/Q545900':
-        # PVL
-        a = 'PVL'
-    elif p_uri =='http://www.wikidata.org/entity/Q100934025':
-        # le centre
-        a = 'LC'
-    elif p_uri =='http://www.wikidata.org/entity/Q151768':
-        # parti bourgeois démocrate
-        a = 'PBD'
-    elif p_uri =='http://www.wikidata.org/entity/Q477228':
-        # parti des paysans et artisans indépendants
-        a = 'PAI'
-    elif p_uri =='http://www.wikidata.org/entity/Q667718':
-        # parti évangélique suisse
-        a = 'PEV'
-    else:
-        # genre autre
-        a = 'A'
-    return a 
-```
-
-cette seconde version détaille tous les partis obtenus dans la population
 ``` sparql
 def code_parti(p_uri):
     if p_uri == 'http://www.wikidata.org/entity/Q303745':
