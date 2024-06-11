@@ -48,8 +48,7 @@ ce [carnet](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyt
 Diagramme des résidus pondérés:
 ![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/genre_periode_parti_resid_ponderes.jpg)
 
-Plan factoriel
-![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/genre_p%C3%A9riode_parti_factor_map.png)
+[Plan factoriel](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/wdt_partis_genre_p%C3%A9riodes_plan_factoriel.ipynb)
 
 ## requêtes de travail 
 
