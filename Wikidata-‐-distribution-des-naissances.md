@@ -1,6 +1,6 @@
 # Wikidata distribution des naissances
 
-Le 1e exercice a effectuer demandait de faire une représentation et une distribution dans des graphiques de ma population suivant les dates de naissance et ensuite le genre. Le déroulement des différentes étapes se trouvent sur ce [carnet](notebooks_jupyter/wikidata_exploration/wdt_distribution_naissances.ipynb) et ci-dessous se trouvent les tableaux graphiques ainsi que des commentaires sur la population et les résultats.
+Le 1e exercice a effectuer demandait de faire une représentation et une distribution dans des graphiques de ma population suivant les dates de naissance et ensuite le genre. Le déroulement des différentes étapes se trouvent sur ce [carnet](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/wdt_distribution_naissances.ipynb) et ci-dessous se trouvent les tableaux graphiques ainsi que des commentaires sur la population et les résultats.
 
 ## distribution des naissances par périodes de 10ans et selon le genre
 ![naissances_distribution_10ans_genre (1)](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/naissances_distribution_10ans_genre.jpg)
