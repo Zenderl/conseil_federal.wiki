@@ -7,8 +7,7 @@ les cartes, dues à la taille du fichier, se présente sous des fichiers html
 
 distribution des lieux de naissance:
 [carte html interractive ](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/lieu_naissance_points_test.html)
-[carte HTML](file:///C:/Users/LZender/Documents/Travail/unine/histoire/humanit%C3%A9s%20num%C3%A9riques/conseil_federal/notebooks_jupyter/wikidata_exploration/images/lieu_naissance_points_test.html)
-
+>> comment rendre ce fichier/lien accessible et lisible depuis le wiki
 
 évolution des lieux de naissance
 >> pblm dans la fonction
