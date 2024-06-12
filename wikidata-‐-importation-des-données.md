@@ -6,7 +6,7 @@ ce carnet fonctionne de manière très détaillé et par étapes afin de facilit
 
 Cette requête fonctionne comme le pieds de pivot de ma base de données et permet d'aller chercher les priorités dont j'ai besoin
 ``` sparql
-SELECT DISTINCT ?item  ?itemLabel  ?gender ?birthYear ?partiUri
+SELECT DISTINCT ?item  ?itemLabel  ?gender ?birthYear ?partiUri ?langues ?languesLabel ?lieunaissance ?lieunaissanceLabel ?coordinates # ?type
         WHERE {
             {
          
@@ -20,12 +20,174 @@ SELECT DISTINCT ?item  ?itemLabel  ?gender ?birthYear ?partiUri
               wdt:P569 ?birthDate;
                 wdt:P21 ?gender;
                 wdt:P102 ?partiUri;
+                wdt:P1412 ?langues;
+                wdt:P19 ?lieunaissance.
+         OPTIONAL {
+            ?lieunaissance wdt:P625 ?coordinates.
+              # ?birthPlace  wdt:P31 ?type
+          }
         BIND(REPLACE(str(?birthDate), "(.*)([0-9]{4})(.*)", "$2") AS ?birthYear)
         FILTER(xsd:integer(?birthYear) > 1900 )
 
           SERVICE wikibase:label { bd:serviceParam wikibase:language "en" }
         } 
      ORDER BY ?birthYear
+```
+
+## création des codes
+code genre
+```sparql
+
+ def code_genre(genre_uri):
+    if genre_uri == 'http://www.wikidata.org/entity/Q6581097':
+        # genre masculin
+        a = 'M'
+    elif genre_uri =='http://www.wikidata.org/entity/Q6581072':
+        # genre féminin
+        a = 'F'
+    else :
+        return 'A'
+    return a  
+```
+
+code partis politique
+```sparql
+def code_parti(parti_uri):
+    if parti_uri == 'http://www.wikidata.org/entity/Q303745':
+        # PS
+        a = 'PS'
+    elif parti_uri =='http://www.wikidata.org/entity/Q385258':
+        # UDC
+        a = 'UDC'
+    elif parti_uri =='http://www.wikidata.org/entity/Q13850128':
+        # PRD
+        a = 'PRD'
+    elif parti_uri =='http://www.wikidata.org/entity/Q659461':
+        # PDC
+        a = 'PRD'
+    elif parti_uri =='http://www.wikidata.org/entity/Q659739':
+        # Les Verts
+        a = 'Verts'
+    elif parti_uri =='http://www.wikidata.org/entity/Q202638':
+        # PLR
+        a = 'PLR'
+    elif parti_uri =='http://www.wikidata.org/entity/Q667785':
+        # PLS
+        a = 'PLS'
+    elif parti_uri =='http://www.wikidata.org/entity/Q550295':
+        # alliance des indépendants
+        a = 'ALL_IND'
+    elif parti_uri =='http://www.wikidata.org/entity/Q545900':
+        # PVL
+        a = 'PVL'
+    elif parti_uri =='http://www.wikidata.org/entity/Q100934025':
+        # le centre
+        a = 'LC'
+    elif parti_uri =='http://www.wikidata.org/entity/Q151768':
+        # parti bourgeois démocrate
+        a = 'PBD'
+    elif parti_uri =='http://www.wikidata.org/entity/Q477228':
+        # parti des paysans et artisans indépendants
+        a = 'PAI'
+    elif parti_uri =='http://www.wikidata.org/entity/Q667718':
+        # parti évangélique suisse
+        a = 'PEV'
+    elif parti_uri =='http://www.wikidata.org/entity/Q661771':
+        # parti suisse du travail
+        a = 'PST'
+    elif parti_uri =='http://www.wikidata.org/entity/Q660046':
+        # démocrates suisse ou action nationale
+        a = 'DS'
+    elif parti_uri =='http://www.wikidata.org/entity/Q668101':
+        # ligue des Tessinois
+        a = 'lega'
+    elif parti_uri =='http://www.wikidata.org/entity/Q2145393':
+        # mouvement républicain
+        a = 'MR'
+    elif parti_uri =='http://www.wikidata.org/entity/Q667836':
+        # union démocratique fédérale
+        a = 'UDF'
+    elif parti_uri =='http://www.wikidata.org/entity/Q681843':
+        # parti démocrate suisse
+        a = 'PDS'
+    elif parti_uri =='http://www.wikidata.org/entity/Q667725':
+        # parti chrétien social
+        a = 'PDC'
+    elif parti_uri =='http://www.wikidata.org/entity/Q663580':
+        # mouvement citoyens genevois
+        a = 'MCG'
+    elif parti_uri =='http://www.wikidata.org/entity/Q362949':
+        # organisation progressistes de Suisse
+        a = 'POCH'
+    elif parti_uri =='http://www.wikidata.org/entity/Q327591':
+        # indépendant
+        a = 'IND'
+    elif parti_uri =='http://www.wikidata.org/entity/Q13124':
+        # parti libéral démocrate
+        a = 'FDP'
+    elif parti_uri =='http://www.wikidata.org/entity/Q684909':
+        # collection fédérale Eidgenössische Sammlung
+        a = 'CF'
+    elif parti_uri =='http://www.wikidata.org/entity/Q677491':
+        # mouvement socio-libéral
+        a = 'SLB'
+    elif parti_uri =='http://www.wikidata.org/entity/Q672946':
+        # parti suisse de la liberté
+        a = 'PSL'
+    elif parti_uri =='http://www.wikidata.org/entity/Q672926':
+        # front national
+        a = 'FN'
+    elif parti_uri =='http://www.wikidata.org/entity/Q3366732':
+        # parti socialiste autonome
+        a = 'PSA'
+    elif parti_uri =='http://www.wikidata.org/entity/Q3366188':
+        # parti chrétien-social indépendant
+        a = 'PCSI'
+    elif parti_uri =='http://www.wikidata.org/entity/Q286683':
+        # solidaritéS
+        a = 'Sol'
+    elif parti_uri =='http://www.wikidata.org/entity/Q255650':
+        # la Gauche alternative linke
+        a = 'AL'
+    elif parti_uri =='http://www.wikidata.org/entity/Q20012603':
+        # ensemble à gauche
+        a = 'EaG'
+    elif parti_uri =='http://www.wikidata.org/entity/Q13142801':
+        # Neue Front
+        a = 'NeF'
+    elif parti_uri =='http://www.wikidata.org/entity/Q1254507':
+        # alliance verte et sociale bernoise, grünes bündnis
+        a = 'GB'
+    elif parti_uri =='http://www.wikidata.org/entity/Q1186111':
+        # demokratisch-soziale partei
+        a = 'PDC'
+    elif parti_uri =='http://www.wikidata.org/entity/Q1084149':
+        # parti chrétien-social d'obwald
+        a = 'PCS'
+    elif parti_uri =='http://www.wikidata.org/entity/Q10594788':
+        # action nationale pour le peuple et la patrie
+        a = 'NA'
+    else:
+        return 'A'
+        
+    return a 
+```
+
+code langues
+```sparql
+def code_langue(langue_uri):
+    if langue_uri == 'http://www.wikidata.org/entity/Q652':
+        # italien
+        a = 'IT'
+    elif langue_uri =='http://www.wikidata.org/entity/Q150':
+        # français
+        a = 'FR'
+    elif langue_uri =='http://www.wikidata.org/entity/Q188	':
+        # allemand
+        a = 'ALL'
+    else :
+        return 'ALL'
+    return a  
 ```
 
 code lieu de naissance 
@@ -1183,7 +1345,97 @@ def code_lieu(lieu_naissance_uri):
     elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q29015165':
         # ilanz
         a = 'C'
+    elif lieu_naissance_uri =='http://www.wikidata.org/entity/Q70355':
+        # randogne
+        a = 'C'
     else :
         return 'ALL'
     return a  
      ```
+
+## création des tables dans la base de données
+
+wdt_personnes 
+```sparql
+CREATE TABLE wdt_personnes ( 
+ id INTEGER PRIMARY KEY, 
+ personne_uri TEXT,
+ nom_prenom TEXT,
+ annee_naissance INTEGER,
+ fk_spatialisation_id INTEGER,
+ fk_lieu_naissance_id INTEGER,
+ fk_genre_id INTEGER,
+ FOREIGN KEY (fk_lieu_naissance_id) REFERENCES wdt_lieu_naissance(id),
+ FOREIGN KEY (fk_spatialisation_id) REFERENCES wdt_spatialisation(id),
+ FOREIGN KEY (fk_genre_id) REFERENCES wdt_genre(id)
+)
+```
+
+wdt_partis
+```spaqrql
+CREATE TABLE wdt_partis ( 
+ id INTEGER PRIMARY KEY, 
+ parti_code TEXT,
+ parti_uri TEXT
+)
+```
+
+wdt_langues
+```sparql
+CREATE TABLE wdt_langues ( 
+ id INTEGER PRIMARY KEY, 
+ code_langue TEXT
+)
+```
+
+wdt_lieu_naissance
+```sparql
+CREATE TABLE IF NOT EXISTS wdt_lieu_naissance ( 
+ id INTEGER PRIMARY KEY, 
+ code_lieu TEXT,
+ lieu_naissance_uri TEXT
+)
+```
+
+wdt_spatialisation
+```sparql
+CREATE TABLE IF NOT EXISTS wdt_spatialisation ( 
+    id INTEGER PRIMARY KEY, 
+    lieu_coord TEXT,
+    lieu_naissance_uri TEXT,
+    lieu_naissance_label TEXT
+)
+```
+
+wdt_genre
+```sparql
+CREATE TABLE IF NOT EXISTS wdt_genre ( 
+    id INTEGER PRIMARY KEY, 
+    genre_code TEXT,
+    genre_uri TEXT
+)
+```
+
+wdt_personnes_partis
+```sparql
+CREATE TABLE wdt_personnes_partis ( 
+ id INTEGER PRIMARY KEY, 
+ fk_personne_id INTEGER,
+ fk_parti_id INTEGER,
+ FOREIGN KEY (fk_personne_id) REFERENCES wdt_personnes(id),
+ FOREIGN KEY (fk_parti_id) REFERENCES wdt_partis(id)
+)
+```
+
+wdt_personnes_langues
+```sparql
+CREATE TABLE wdt_personnes_langues ( 
+ id INTEGER PRIMARY KEY, 
+ fk_personne_id INTEGER,
+ fk_langue_id INTEGER,
+ FOREIGN KEY (fk_personne_id) REFERENCES wdt_personnes(id),
+ FOREIGN KEY (fk_langue_id) REFERENCES wdt_langues(id)
+)
+```
+
+
