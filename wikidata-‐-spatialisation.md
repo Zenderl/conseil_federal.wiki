@@ -6,7 +6,7 @@ cette page est dédiée au [carnet sur la spatialisation des lieux de naissance]
 les cartes, dues à la taille du fichier, se présente sous des fichiers html
 
 distribution des lieux de naissance:
-![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/lieu_naissance_points_test.html)
+[](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/lieu_naissance_points_test.html)
 
 évolution des lieux de naissance
 >> pblm dans la fonction
