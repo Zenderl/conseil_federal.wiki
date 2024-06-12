@@ -6,7 +6,7 @@ cette page est dédiée au [carnet sur la spatialisation des lieux de naissance]
 les cartes, dues à la taille du fichier, se présente sous des fichiers html
 
 distribution des lieux de naissance:
-[carte interractive](file:///C:/Users/LZender/Documents/Travail/unine/histoire/humanit%C3%A9s%20num%C3%A9riques/conseil_federal/notebooks_jupyter/wikidata_exploration/images/lieu_naissance_points_test.html)
+>> j'arrive pas à joindre le fichier html dans le github
 
 évolution des lieux de naissance
 >> pblm dans la fonction
