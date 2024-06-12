@@ -191,7 +191,7 @@ def code_langue(langue_uri):
 ```
 
 code lieu de naissance 
-``` sparql
+```sparql
 def code_lieu(lieu_naissance_uri):
     if lieu_naissance_uri == 'http://www.wikidata.org/entity/Q72':
         # zurich
@@ -1351,7 +1351,7 @@ def code_lieu(lieu_naissance_uri):
     else :
         return 'ALL'
     return a  
-     ```
+```
 
 ## création des tables dans la base de données
 
