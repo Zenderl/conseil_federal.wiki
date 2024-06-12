@@ -23,3 +23,15 @@ Nous allons nous baser sur le concept du [diagramme de classe](https://fr.wikipe
 ## requêtes sur la base de donnees
 * [questions de recherche sous forme de requêtes SQL](https://github.com/Zenderl/conseil_federal/wiki/requ%C3%AAtes-SQL-%E2%80%90-views)
 * [requêtes SQL récurrentes](https://github.com/Zenderl/conseil_federal/wiki/requ%C3%AAtes-SQL-%E2%80%90-requ%C3%AAtes-r%C3%A9currentes)
+
+## wikidata informations
+* [wikidata introduction](https://github.com/Zenderl/conseil_federal/wiki/wikidata--%E2%80%90-introduction)
+* [wikidata importation des données](https://github.com/Zenderl/conseil_federal/wiki/wikidata-%E2%80%90-importation-des-donn%C3%A9es)
+* [wikidata propriétés](https://github.com/Zenderl/conseil_federal/wiki/Wikidata-%E2%80%90-propri%C3%A9t%C3%A9s)
+
+## wikidata carnets d'analyse
+* [distribution des naissances](https://github.com/Zenderl/conseil_federal/wiki/Wikidata-%E2%80%90-distribution-des-naissances)
+* [distribution des partis](https://github.com/Zenderl/conseil_federal/wiki/Wikidata-%E2%80%90-distribution-des-partis)
+* [distribution des langes](https://github.com/Zenderl/conseil_federal/wiki/wikidata-%E2%80%90-langues)
+* [distribution des lieux de naissance](https://github.com/Zenderl/conseil_federal/wiki/wikidata-%E2%80%90-lieu-de-naissance)
+* [spatialisation des lieux de naissance](https://github.com/Zenderl/conseil_federal/wiki/wikidata-%E2%80%90-spatialisation)
