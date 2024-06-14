@@ -1,39 +1,26 @@
 # Wikidata - distribution des partis
 cette page permet de documenter le carnet jupyterlab sur la [distribution des partis](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/wdt_partis_genre_p%C3%A9riodes.ipynb) dans ma population. l'idée est de réaliser une variable qualitative univariée en premier lieu, puis bivariée en prenant en compte du genre. 
 
-## variable qualitative univariée - nom du parti
-le 1e test s'intéresse à la distribution de ma population suivant les différents partis. Pour ce faire, j'ai besoin d'aller chercher les propriétés relatives aux noms des partis sur ma base de données. Cette requête permet de récupérer des données pour les noms des partis et les dates de naissances. Je me base sur le carnet import_wikidata qui me sert de point de pivot pour toutes mes tables et données sur ma population.
-
-``` sql
-   SELECT parti_uri, parti_code, COUNT(*) as effectif
-FROM 
-    wdt_personnes wp
-JOIN 
-    wdt_personnes_partis wpp   ON wp.id = wpp.fk_personne_id
-JOIN 
-    wdt_partis wp2  ON wp2.id = wpp.fk_parti_id
-GROUP BY parti_uri , parti_code
-ORDER BY effectif DESC
-```
-
 ## variable qualitative bivariée - distribution des genres selon les partis et distributions des partis suivant les époques
 
 ### regroupement par partis et par période
 Je commence par analyser les partis par périodes en proposant un regroupement par orientation (cf requête de travail). Cela me permet de proposer un tableau de contingence afin de voir les attractions ou répulsions dans ma population. Je réalise deux graphiques en interchangeant les valeurs sur les axes afin d'observer ma population à travers le prisme des périodes ou des partis.
 
 graphique représentant les périodes selon les partis: 
-![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/partis_par_p%C3%A9riodes.jpg)
+![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/partis_par_p%C3%A9riodes_bis.jpg)
+Ce graphique permet de voir la distribution des périodes selon les partis et voir ainsi les évolutions au cour du XXe siècle. Par exemple, on peut voir des courbes inverses entre le centre qui passe de la 1e orientation politque jusqu'à la fin de la Seconde Guerre mondiale et de l'autre côté la droite libérale qui prend de plus en plus d'empleur dès les 30 glorieuses, en dépassant les 3% durant l'entre-deux guerre.
 
 graphique représentant les partis selon les périodes : 
 ![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/partis_par_p%C3%A9riodes_bis.jpg)
+Ce graphe présente les même résultats mais de manière inversée en regardant cette fois les partis selon les périodes. On peut voir par exemple l'évolution de la gauche qui saprès une stabilisation se renforce fortement durant les 30 glorieuses, cela peut être mis en lien avec la force des syndicats et de la gauche jusqu'à la crise pétrolière, avec notamment l'augmentation du PS, tant au Conseil national ou au Conseil fédéral.
 
 résidus pondérés :
 ![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/partis_par_p%C3%A9riodes_%C3%A9carts_pond%C3%A9r%C3%A9s.jpg)
+Ce tableau présente les attractions et répulsions entre les partis et les périodes. En soit, ce sont toujours les mêmes résultats, mais présentés de différentes manières. On peut voir très nettement la diminution du centre et de l'autre côté l'augmentation des écologistes.
 
-La création du carnet wikidata_import permet de ne pas aller rechercher des données sur wikidata, mais j'ai à ce moment-là juste besoin de faire un join entre mes deux tables.
 
 ### regroupement par genre et par orientation politique
-Dans cette seconde partie, je m'intéresse à la répartition du genre suivant les partis politiques. Je ne prends pas en compte la période, car il y a un biais avec le droit de vote des femmes qui n'arrive qu'en 1971. Je préfère m'intéresser à la répartition des genres selon les orientations politiques
+Dans cette seconde partie, je m'intéresse à la répartition du genre suivant les partis politiques. Je ne prends pas tout de suite en compte la période, car il y a un biais avec le droit de vote des femmes qui n'arrive qu'en 1971. Mais ce biais à une limite car il ne tient pas compte de l'évolution de la répartition politique du parlement présentée dans les précédents tableaux.
 
 genre par orientation politique : 
 ![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/genre_par_parti.jpg)
@@ -48,10 +35,21 @@ ce [carnet](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyt
 Diagramme des résidus pondérés:
 ![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/genre_periode_parti_resid_ponderes.jpg)
 
-_plan_factoriel_
 ## requêtes de travail 
 
-### regroupement par partis et périodes
+requête de base
+``` sql
+   SELECT parti_uri, parti_code, COUNT(*) as effectif
+FROM 
+    wdt_personnes wp
+JOIN 
+    wdt_personnes_partis wpp   ON wp.id = wpp.fk_personne_id
+JOIN 
+    wdt_partis wp2  ON wp2.id = wpp.fk_parti_id
+GROUP BY parti_uri , parti_code
+ORDER BY effectif DESC
+```
+regroupement par partis et périodes
 ```sparql
 SELECT 
     wpp.fk_parti_id,
@@ -71,7 +69,7 @@ JOIN
 ORDER BY 
     wp.annee_naissance;
 ```
-### regroupement par genre et par orientation politique
+regroupement par genre et par orientation politique
 ```sparql
 SELECT 
     wpp.fk_parti_id,
@@ -92,15 +90,7 @@ ORDER BY
     wp.annee_naissance;
 ```
 
-### distribution des périodes
-Ma population s'étend entre 1901 et 1996 pour les dates de naissances. Dans le cadre du carnet wdt_parti_name_exploration je propose une analyse temporelle des répartitions dans les partis politiques. Pour ce faire, j'ai établis différentes périodes, elles sont basées sur une distribution qualitatives et non sur une distribution ordonnées. 
-- 1901-1914 > début du XXe siècle, la première guerre mondiale faisant office de point de rupture
-- 1915-1929 > comprend la 1e guerre mondiale jusqu'au crash boursier de 1929
-- 1930-1945 > comprend la crise économique des annnées 30' ainsi que la montée du faschisme jusqu'à la fin de la seconde guerre mondiale. J'ai souhaité lié ces deux éléments pour d'une part éviter de fragmenter trop mes périodes et d'autres parts car il me semblait y avoir une cohérence comme la montée du faschisme débute justement dans les années 30'
-- 1946-1975 > comprend la période des trentes glorieuses, le choc pétrolier et la crise économique majeure qui s'en est suivie font office de point de rupture
-- 1976-1996 > comprend la période post-trente glorieuses
-
-### regroupement des partis
+regroupement des partis
 si on ne fait pas de regroupement des parti, la répartition par périodes est rendu illisible au vu du nombre de parti. Je dois donc grouper les partis suivant des catégories plus globales, car 37 variables c'est trop. Je propose donc de délimiter les partis suivant une variable quantitatives nominales allant de l'extrême gauche à l'extrême droite en laissant à chaque fois une valeur "indépendants" pour les partis difficilement classable (les indépendants par exemple)
 
 Je me base sur les informations de wikidata pour proposer le code de distribution, orientation_code. Même en se basant sur les informations wikidata, il y a une distance à prendre par rapport aux résultats surtout car l'évolution des partis suivant les périodes est assez différentes.
