@@ -24,20 +24,24 @@ Dans cette seconde partie, je m'intéresse à la répartition du genre suivant l
 
 genre par orientation politique : 
 ![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/genre_par_parti.jpg)
+ce tableau permet de voir la répartition des orientations politiques selon le genre. On peut voir par exemple la plus forte présence d'hommes à l'extrême droite à l'inverse des écologistes. Mais comme expliqué plus haut, l'absence de la tempolarisation amène un biais de lecture, dans la répartition du genre au centre par exemple.
 
 tableau des écarts pondérés : 
 ![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/partis_par_genre_%C3%A9carts_pond%C3%A9r%C3%A9s.jpg)
+Ce tableau permet de mieux faire resortir les attractions/répulsions entre le genre et les orientations politiques. Pour revenir à l'exemple précédent, on vient clairement qu'il y a une forte attraction femme-écologiste et à l'inverse une répulsion femme-extrême droite.
 
 
 # distribution des partis selon le genre/périodes et les orientations politique
-ce [carnet](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/wdt_partis_genre_p%C3%A9riodes_plan_factoriel.ipynb) permet d'aller plus loin en mettant en regard la distribution selon les genres ET les  périodes face à l'orientation politique, avec notamment des plans factoriels.
+ce [carnet](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/wdt_partis_genre_p%C3%A9riodes_plan_factoriel.ipynb) permet d'aller plus loin en mettant en regard la distribution selon les genres ET les  périodes face à l'orientation politique, avec notamment des plans factoriels. Les résultats permettent de faire la jonction entre les deux chapitres ci-dessus et de renforcer la complexité de l'analyse.
 
 Diagramme des résidus pondérés:
 ![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/genre_periode_parti_resid_ponderes.jpg)
+ce tableau permet de représenter les attractions/répulsions entre les orientations politiques et le genre selon la période. Cela renforce l'analyse précédente entre la distribution homme/femme entre l'extrême droite et les écologistes. On peut voir durant la période des 30 glorieuses une attraction des hommes pour l'etrême droite alors que pour les femmes, il y a une répulsion à peu près du même ordre. De la même manière on a pu voir une grande diminution du centre durant la dernière période et une petite répulsion des femmes pour cette orientation. le tableau pondéré global permet de renforcer cette conclusion en voyant d'un côté une diminution du centre dès les 30 glorieuses et de l'autre une forte répulsion de la part des femmes dès 1976.
 
 ## requêtes de travail 
 
 requête de base
+cette requête permet de récupérer les données de la base de données, avec pour le coup plusieurs jointures, dont celle sur la table pivot wdt_personnes_partis.
 ``` sql
    SELECT parti_uri, parti_code, COUNT(*) as effectif
 FROM 
