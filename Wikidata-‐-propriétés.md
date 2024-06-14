@@ -1,7 +1,77 @@
 # wikidata - propriétés
 cette page permet de lister les propriétés de ma population, la [liste complète sous forme CSV](https://github.com/Zenderl/conseil_federal/blob/main/propri%C3%A9t%C3%A9s_CN.csv) est disponible sur l'onglet code. les propriétés sont répertoriées entre 1848 et 2019, pour la suite des analyses la période va peut-être changer, mais il me semblait important de lister l'ensemble de la période d'existence du Conseil national
 
+
 Pour la suite du travail, je conserve uniquement les individus né.e.s entre 1900 et 2000 afin d'être sure d'avoir assez d'informations sur leurs propriétés (parti, langue, ...)
+
+## propriétés de ma population 
+est-ce qu'il est nécessaire pour les analyses de mettre le nom/prénom des individu ou est-ce que leur ID suffit ?
+dans le même genre, est-ce qu'il est pertinent de noter la date de naissance ou la langue ?
+Je ne trouve pas d'infos dans wikidata sur la formation (certains on un lieu de formation mais c'est pas la majorité) ou l'occupation de ma population (ils sont presque tous mis comme politicien), ainsi que sur leur canton d'origine (ce sont les localités d'origine qui sont indiquées). ce manque de données peut me poser problème pour les analyses bivariées sur la répartition par canton, mais je peux voir pour me consacrer uniquement à la répartition par genre qui est documentée.
+
+>> mettre à jour en fonction des analyses que j'effectue vrm
+### de disposer d'une analyse de distribution de variables qualitatives dans le temps
+On peut voir l'évolution des représentant.e.s par parti dans le temps
+on a besoin des propriétés suivantes
+* nom des parti P102
+* nom P734
+* prénom P735
+
+
+### d'une ou plus analyses bivariées
+Un exemple d'analyse bivariée serait de voir la répartition des femmes suivant les partis
+on a besoin des propriétés suivantes 
+* genre P21
+* nom du parti P102
+* nom P734
+* prénom P735
+* (date de naissance P569 ?)
+
+Un autre exemple serait de voir la répartition des partis selon les cantons
+on a besoin des propriétés suivantes 
+* nom P734
+* prénom P735
+* nom du parti P102
+* **canton** essayer de mettre pe electoral district P768
+* langue P1412 (si on veut aller plus loin)
+
+Si j'utilise que wikidata pour trouver des données, je peux remplacer l'analyse par canton en regardant la répartition linguistique suivant le parti.
+on a besoin des propriétés suivantes
+* nom P734
+* prénom P735
+* nom du parti P102
+* langue P1412
+
+### de connaître des relations directes entre personnes (ex.: étudiant/élève de ou semblable)
+On peut essayer de voir qui était membre avec qui au Conseil national. c'est faible comme analyse, mais on est sur qu'il y a les données sur wikidata
+on a besoin des propriétés suivantes
+* nom P734
+* prénom P735
+* date de début P580
+* date de fin P582
+* mandat au CN P39
+
+### de connaître des appartenance à des organisations
+On peut regarder la participation à une organisation léguilative cantonale ou à un executif cantonal
+on a besoin des propriétés suivantes 
+* nom P734
+* prénom P735
+* mandat/occupation P39 (position held)
+* **type de mandat**
+* **canton** (est-ce que c'est important ou ca complique trop)
+le problème c'est que wikidata ne donne pas d'infos sur les occupations politiques autres que conseil fédéral ou conseil national
+
+### analyses multivariées
+
+Un exemple d'analyse bivariée serait de voir la répartition des femmes suivant les partis et la région linguistique
+on a besoin des propriétés suivantes 
+* genre P21
+* nom du parti P102
+* nom P734
+* prénom P735
+* langue P1412
+* (date de naissance P569 ?)
+
 
 ```spaqrl
 SELECT ?p ?propLabel ?eff
