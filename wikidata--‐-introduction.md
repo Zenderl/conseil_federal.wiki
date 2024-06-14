@@ -12,3 +12,14 @@ Le semestre de printemps 24 propose de faire de l'analyse de données en se basa
 Ce nouveau projet est basé uniquement sur des données disponible sur wikidata afin de rester dans les limites de l'exercice. Cela a pour effets de limiter les analyses possibles, par exemple il n'y a pas assez d'informations sur l'occupation de mes individus car èrès de 50% n'a que la mention 'politicien.ne'. Et, contrairement au Conseil fédéral, nous n'avons pas pu réaliser d'analyses de réseaux ou sur les autres mandats politiques car c'est derniers ne sont que très rarement référencés sur wikidata. Ce manque dans la base de données en ligne représente la limite de la complexité de ma population et de l'exercice proposé. Il a néanmoins été décidé de rester uniquement sur des données disponibles sur wikidata et de plutôt mettre en avant l'intérêt heuristique de l'exercice par rapport à une analyse plus exhaustive.
 
 Il faut aussi noter qu'aucune date de membership n'est incluse dans ce MCD et dans la base de données de manière générale, pour la simple et bonne raison que ces informations ne sont pas disponible sur wikidata pour une majorité des individus. C'est pourquoi la seule date présente concerne la 'date de naissance' et que pour les analyses de spatialisation ce sont les 'lieu de naissance' qui sont mobilisés.
+
+## questions de recherches 
+
+## distribution des périodes
+Ma population s'étend entre 1901 et 1996 pour les dates de naissances. Dans le cadre du carnet wdt_parti_name_exploration je propose une analyse temporelle des répartitions dans les partis politiques. Pour ce faire, j'ai établis différentes périodes, elles sont basées sur une distribution qualitatives et non sur une distribution ordonnées.
+
+1901-1914 > début du XXe siècle, la première guerre mondiale faisant office de point de rupture
+1915-1929 > comprend la 1e guerre mondiale jusqu'au crash boursier de 1929
+1930-1945 > comprend la crise économique des annnées 30' ainsi que la montée du faschisme jusqu'à la fin de la seconde guerre mondiale. J'ai souhaité lié ces deux éléments pour d'une part éviter de fragmenter trop mes périodes et d'autres parts car il me semblait y avoir une cohérence comme la montée du faschisme débute justement dans les années 30'
+1946-1975 > comprend la période des trentes glorieuses, le choc pétrolier et la crise économique majeure qui s'en est suivie font office de point de rupture
+1976-1996 > comprend la période post-trente glorieuses
