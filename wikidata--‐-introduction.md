@@ -1,79 +1,14 @@
 # wikidata introduction
 
 ![conseil_national_diagram](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/conseil_national_diagram.png)
-Ce diagramme représente le modèle conceptuel de ma population générée par DBeaver. 
+
+Ce diagramme représente le modèle conceptuel de ma population générée par DBeaver. La table wdt_personnes est le centre de la base de données et fait la jonction avec les autres tables, il s'agit pour la plupart des tables de _persistent item_. A l'exception des tables wdt_personnes_partis et wdt_personnes_langues qui nécessite une table intermédiaire, de type _temporal entity_, car un.e individus peut avoir plus langues ou être membres de plusieurs partis. Cette table pivot permet de ne pas créer de doublons dans la base de données et en même temps de prendre en compte les différences qui peuvent subvenir dans la population. 
 
 
 ## présentation du projet et de la population
 Le semestre de printemps 24 propose de faire de l'analyse de données en se basant sur la même population que le semestre d'automne 23. Dans mon cas, la population est trop faible pour que cela fonctionne et je me suis rabattue sur les membres du Conseil national né.e.s entre 1900 et 2000 (suivant les données disponibles). J'ai mis une limite à 1900, car depuis cette date je suis sure d'avoir assez d'informations et propriétés pour mes individus, par exemple l'appartenance à un parti politique n'est pas toujours représenté pour les individus antérieurs à cette date. Pour se faire, je me base sur wikidata, l'exercice devrait aussi se faire avec dbpedia mais je n'ai pas réussi à trouver des résultats pour ma population.
 
-### informations sur la population
+## commentaires méthodologique
+Ce nouveau projet est basé uniquement sur des données disponible sur wikidata afin de rester dans les limites de l'exercice. Cela a pour effets de limiter les analyses possibles, par exemple il n'y a pas assez d'informations sur l'occupation de mes individus car èrès de 50% n'a que la mention 'politicien.ne'. Et, contrairement au Conseil fédéral, nous n'avons pas pu réaliser d'analyses de réseaux ou sur les autres mandats politiques car c'est derniers ne sont que très rarement référencés sur wikidata. Ce manque dans la base de données en ligne représente la limite de la complexité de ma population et de l'exercice proposé. Il a néanmoins été décidé de rester uniquement sur des données disponibles sur wikidata et de plutôt mettre en avant l'intérêt heuristique de l'exercice par rapport à une analyse plus exhaustive.
 
-## propriétés de ma population 
-est-ce qu'il est nécessaire pour les analyses de mettre le nom/prénom des individu ou est-ce que leur ID suffit ?
-dans le même genre, est-ce qu'il est pertinent de noter la date de naissance ou la langue ?
-Je ne trouve pas d'infos dans wikidata sur la formation (certains on un lieu de formation mais c'est pas la majorité) ou l'occupation de ma population (ils sont presque tous mis comme politicien), ainsi que sur leur canton d'origine (ce sont les localités d'origine qui sont indiquées). ce manque de données peut me poser problème pour les analyses bivariées sur la répartition par canton, mais je peux voir pour me consacrer uniquement à la répartition par genre qui est documentée.
-
->> mettre à jour en fonction des analyses que j'effectue vrm
-### de disposer d'une analyse de distribution de variables qualitatives dans le temps
-On peut voir l'évolution des représentant.e.s par parti dans le temps
-on a besoin des propriétés suivantes
-* nom des parti P102
-* nom P734
-* prénom P735
-
-
-### d'une ou plus analyses bivariées
-Un exemple d'analyse bivariée serait de voir la répartition des femmes suivant les partis
-on a besoin des propriétés suivantes 
-* genre P21
-* nom du parti P102
-* nom P734
-* prénom P735
-* (date de naissance P569 ?)
-
-Un autre exemple serait de voir la répartition des partis selon les cantons
-on a besoin des propriétés suivantes 
-* nom P734
-* prénom P735
-* nom du parti P102
-* **canton** essayer de mettre pe electoral district P768
-* langue P1412 (si on veut aller plus loin)
-
-Si j'utilise que wikidata pour trouver des données, je peux remplacer l'analyse par canton en regardant la répartition linguistique suivant le parti.
-on a besoin des propriétés suivantes
-* nom P734
-* prénom P735
-* nom du parti P102
-* langue P1412
-
-### de connaître des relations directes entre personnes (ex.: étudiant/élève de ou semblable)
-On peut essayer de voir qui était membre avec qui au Conseil national. c'est faible comme analyse, mais on est sur qu'il y a les données sur wikidata
-on a besoin des propriétés suivantes
-* nom P734
-* prénom P735
-* date de début P580
-* date de fin P582
-* mandat au CN P39
-
-### de connaître des appartenance à des organisations
-On peut regarder la participation à une organisation léguilative cantonale ou à un executif cantonal
-on a besoin des propriétés suivantes 
-* nom P734
-* prénom P735
-* mandat/occupation P39 (position held)
-* **type de mandat**
-* **canton** (est-ce que c'est important ou ca complique trop)
-le problème c'est que wikidata ne donne pas d'infos sur les occupations politiques autres que conseil fédéral ou conseil national
-
-### analyses multivariées
-
-Un exemple d'analyse bivariée serait de voir la répartition des femmes suivant les partis et la région linguistique
-on a besoin des propriétés suivantes 
-* genre P21
-* nom du parti P102
-* nom P734
-* prénom P735
-* langue P1412
-* (date de naissance P569 ?)
-
+Il faut aussi noter qu'aucune date de membership n'est incluse dans ce MCD et dans la base de données de manière générale, pour la simple et bonne raison que ces informations ne sont pas disponible sur wikidata pour une majorité des individus. C'est pourquoi la seule date présente concerne la 'date de naissance' et que pour les analyses de spatialisation ce sont les 'lieu de naissance' qui sont mobilisés.
