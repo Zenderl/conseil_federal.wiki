@@ -27,7 +27,7 @@ genre par orientation politique :
 ce tableau permet de voir la répartition des orientations politiques selon le genre. On peut voir par exemple la plus forte présence d'hommes à l'extrême droite à l'inverse des écologistes. Mais comme expliqué plus haut, l'absence de la tempolarisation amène un biais de lecture, dans la répartition du genre au centre par exemple.
 
 tableau des écarts pondérés : 
-![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/partis_par_genre_%C3%A9carts_pond%C3%A9r%C3%A9s.jpg)
+![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/partis_par_genre_%C3%A9carts_pond.jpg)
 Ce tableau permet de mieux faire resortir les attractions/répulsions entre le genre et les orientations politiques. Pour revenir à l'exemple précédent, on vient clairement qu'il y a une forte attraction femme-écologiste et à l'inverse une répulsion femme-extrême droite.
 
 
