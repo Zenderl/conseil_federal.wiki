@@ -35,7 +35,10 @@ SELECT DISTINCT ?item  ?itemLabel  ?gender ?birthYear ?partiUri ?langues ?langue
 ```
 
 ## création des codes
+Quant les données sont récupérées sur wikidata, un nettoyage est nécessaire afin de les rendre analysable. Dans le cas de ce projet, ce sont surtout la création de codes qui ont été nécessaire
+
 code genre
+> ce code permet de regrouper les individus par 'M', 'F'. Le 'A' propose de regrouper les individus ne s'identifiant pas dans la binarité, mais dans le cas de ma population cela ne correspond à aucun des individus.
 ```sparql
 
  def code_genre(genre_uri):
@@ -51,6 +54,7 @@ code genre
 ```
 
 code partis politique
+> ce code permet de donner une abbréviation aux différents partis, leur nom n'étant pas toujours indiqués ou alors dans différentes langues. Suite à ce code, un second est proposé en regroupant les partis par les orientations politiques.
 ```sparql
 def code_parti(parti_uri):
     if parti_uri == 'http://www.wikidata.org/entity/Q303745':
@@ -174,6 +178,7 @@ def code_parti(parti_uri):
 ```
 
 code langues
+> ce code permet de distinguer les 3 langues nationales. il a été nécessaire car les données wikidata proposaient plusieurs terminologies pour les germanophones et dans l'intérêt de l'analyse nous les avons toutes réunies sous 'ALL'.
 ```sparql
 def code_langue(langue_uri):
     if langue_uri == 'http://www.wikidata.org/entity/Q652':
@@ -191,6 +196,7 @@ def code_langue(langue_uri):
 ```
 
 code lieu de naissance 
+> ce code est le plus long, il permet de séparer les lieux de naissance entre ville-campagne-étranger. Comme il manque des données référençant les cantons et afin de voir la distribution des partis au-delà d'une simple spatialisation, il nous a semblé pertinent de questionner la distribution ville-campagne. A noter une limite à cette analyse, les lieux référencés sont ceux des naissance, les individus ont pour certains exercés leurs activités politique dans une autre région, et nous avons été obligé d'exclure les lieux de naissance à l'étranger (29 occurences) pour la pertinence de l'analyse.
 ```sparql
 def code_lieu(lieu_naissance_uri):
     if lieu_naissance_uri == 'http://www.wikidata.org/entity/Q72':
@@ -1354,6 +1360,7 @@ def code_lieu(lieu_naissance_uri):
 ```
 
 ## création des tables dans la base de données
+Après le nettoyage des données, nous avons aussi explicité ci-dessous les caractéristiques utilisées pour les différentes tables et les clés étrangères nécessaire.
 
 wdt_personnes 
 ```sparql
