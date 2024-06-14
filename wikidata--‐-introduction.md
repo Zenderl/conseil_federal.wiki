@@ -1,6 +1,7 @@
 # wikidata introduction
 
 ![conseil_national_diagram](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/conseil_national_diagram.png)
+Ce diagramme représente le modèle conceptuel de ma population générée par DBeaver. 
 
 
 ## présentation du projet et de la population
