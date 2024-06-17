@@ -7,7 +7,7 @@ cette page permet de documenter le carnet jupyterlab sur la [distribution des pa
 Je commence par analyser les partis par périodes en proposant un regroupement par orientation (cf requête de travail). Cela me permet de proposer un tableau de contingence afin de voir les attractions ou répulsions dans ma population. Je réalise deux graphiques en interchangeant les valeurs sur les axes afin d'observer ma population à travers le prisme des périodes ou des partis.
 
 graphique représentant les périodes selon les partis: 
-![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/partis_par_p%C3%A9riodes_bis.jpg)
+![](https://github.com/Zenderl/conseil_federal/blob/main/notebooks_jupyter/wikidata_exploration/images/partis_par_p%C3%A9riodes.jpg)
 Ce graphique permet de voir la distribution des périodes selon les partis et voir ainsi les évolutions au cour du XXe siècle. Par exemple, on peut voir des courbes inverses entre le centre qui passe de la 1e orientation politque jusqu'à la fin de la Seconde Guerre mondiale et de l'autre côté la droite libérale qui prend de plus en plus d'empleur dès les 30 glorieuses, en dépassant les 3% durant l'entre-deux guerre.
 
 graphique représentant les partis selon les périodes : 
